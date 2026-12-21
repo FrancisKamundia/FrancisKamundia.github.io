@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pay · Bora</title>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/pay.css?v=4">
+<link rel="stylesheet" href="assets/css/stk.css?v=3">
+<link rel="stylesheet" href="assets/css/altpay.css?v=2">
+</head>
+<body class="pay-body">
+
+<header class="pay-top">
+  <a class="brand" href="index.html" aria-label="Bora home">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" fill="none">
+        <path d="M7.5 12.5a9 9 0 0 1 14.2-4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M24.5 19.5a9 9 0 0 1-14.2 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M21.7 4.6v4h-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.3 27.4v-4h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+      </svg>
+    </span>
+    <span class="brand-word">Bora</span>
+  </a>
+  <div class="pay-top-right">
+    <span class="pay-secure"><span data-icon="lock" data-size="12"></span> Secure checkout</span>
+    <a class="pay-console" href="console.html">Merchant console</a>
+  </div>
+</header>
+
+<main class="pay-shell">
+  <aside class="pay-aside">
+    <div class="pa-glow" aria-hidden="true"></div>
+    <div class="pa-inner">
+      <div class="pa-org">
+        <span class="pa-mark">KC</span>
+        <div><b>Kijani Cooperative</b><span>Nakuru · savings &amp; community</span></div>
+      </div>
+
+      <div class="eyebrow sand" id="linkType">Event</div>
+      <h1 class="pa-title" id="linkTitle">Harvest Gala</h1>
+      <p class="pa-lede" id="linkDesc">
+        An evening of harvest, music and giving at Nakuru Social Hall. Your seat
+        funds the cooperative's youth bursary.
+      </p>
+
+      <div class="pa-prog">
+        <div class="pa-raised"><b id="asideRaised">KES 486,000</b><span id="asideTarget">of KES 700,000</span></div>
+        <div class="pa-bar"><i id="asideBar" style="width:69%"></i></div>
+        <div class="pa-meta"><span id="asideCount">162 supporters</span><span id="asidePct">69% funded</span></div>
+      </div>
+
+      <div class="pa-feed">
+        <div class="pa-feed-head">Recent supporters</div>
+        <div id="asideFeed"></div>
+      </div>
+
+      <div class="pa-foot">
+        <span data-icon="shield" data-size="12"></span>
+        Settles to Stanbic Bank • 4471 · paybill 510600
+      </div>
+    </div>
+  </aside>
+
+  <section class="pay-main">
+    <div class="pay-steps" id="paySteps">
+      <div class="pstep on" data-step="1"><span>1</span> Amount</div>
+      <div class="pstep" data-step="2"><span>2</span> Details</div>
+      <div class="pstep" data-step="3"><span>3</span> Receipt</div>
+    </div>
+
+    <div class="pay-card">
+      <div class="pc-stub">
+        <div class="pc-stub-top">
+          <span class="pc-type" id="stubType">Event</span>
+          <span class="pc-slug" id="stubSlug">pay.bora.app/harvest-gala</span>
+        </div>
+        <div class="pc-stub-name" id="stubName">Harvest Gala</div>
+        <div class="pc-stub-org">Kijani Cooperative · paybill 510600</div>
+      </div>
+
+      <div class="pc-tear" aria-hidden="true"><i></i></div>
+
+      <div class="pc-body" id="payBody"></div>
+
+      <div class="pc-foot">
+        <span data-icon="shield" data-size="12"></span>
+        Encrypted by Bora · no card details are stored
+      </div>
+    </div>
+
+    <div class="pay-more">
+      <div class="pay-more-head">More from Kijani Cooperative</div>
+      <div class="pay-links" id="payLinks"></div>
+    </div>
+  </section>
+</main>
+
+<div class="pay-veil" id="payVeil" role="dialog" aria-modal="true" aria-live="polite">
+  <div class="pv-card">
+    <div class="pv-spin" aria-hidden="true"></div>
+    <h3 id="veilTitle">Sending the request</h3>
+    <p id="veilSub">Check your phone for the payment prompt.</p>
+    <div class="pv-steps" id="veilSteps"></div>
+    <div class="pv-note"><span data-icon="lock" data-size="11"></span> Demo checkout · no real money moves</div>
+  </div>
+</div>
+
+<script src="assets/js/zs-icons.js"></script>
+<script src="assets/js/zs-core.js"></script>
+<script src="assets/js/zs-stk.js?v=4"></script>
+<script src="assets/js/zs-alt.js?v=3"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/zs-data.js"></script>
+<script src="assets/js/pay.js?v=5"></script>
+</body>
+</html>

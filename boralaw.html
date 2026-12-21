@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BoraLaw · Bora</title>
+<meta name="theme-color" content="#04140f">
+<meta name="description" content="BoraLaw is the legal marketplace inside Bora. Find KSL-registered advocates by speciality, ranking and price, book a consultation, and join as a lawyer for KES 2,000 a month.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32.png">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/products.css?v=4">
+<link rel="stylesheet" href="assets/css/stk.css?v=3">
+<link rel="stylesheet" href="assets/css/altpay.css?v=2">
+<link rel="stylesheet" href="assets/css/boralaw.css?v=4">
+</head>
+<body class="prod-body">
+
+<header class="prod-top">
+  <div class="prod-top-inner">
+    <a class="brand" href="index.html" aria-label="Bora home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M7.5 12.5a9 9 0 0 1 14.2-4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24.5 19.5a9 9 0 0 1-14.2 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M21.7 4.6v4h-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10.3 27.4v-4h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-word">Bora</span>
+    </a>
+    <nav class="prod-nav" aria-label="Products">
+      <a href="about.html">About</a>
+      <a href="wallet.html">Wallet</a>
+      <a href="loyalty.html">Rewards</a>
+      <a href="savings.html">Save</a>
+      <a href="church.html">Give</a>
+      <a href="boralaw.html" class="on" aria-current="page">Law</a>
+      <a href="boralawerp.html">Law ERP</a>
+      <a href="rotary.html">Rotary</a>
+      <a href="borapay.html">Pay</a>
+      <a href="cards.html">Cards</a>
+      <a href="apps.html">Apps</a>
+    </nav>
+    <div class="prod-top-actions">
+      <a class="btn btn-line btn-sm" href="#join" data-law-tab="lawyer">Join as a lawyer</a>
+      <a class="btn btn-line btn-sm" href="law-login.html">Sign in</a>
+      <a class="btn btn-solid btn-sm" href="#marketplace"><span data-icon="search" data-size="13"></span> <span class="btn-label">Find a lawyer</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="prod-main">
+
+  <!-- ================= HERO ================= -->
+  <section class="prod-hero law-hero">
+    <div>
+      <div class="eyebrow">BoraLaw · Legal marketplace, Kenya</div>
+      <h1 class="prod-title serif">Good counsel,<br>clearly <em>priced.</em></h1>
+      <p class="prod-lede">
+        BoraLaw connects clients with KSL-registered advocates across Kenya.
+        Compare specialities, rankings and fees before you call, then book a
+        consultation and pay by M-Pesa, bank, card or crypto. Lawyers publish a
+        verified profile for KES 2,000 a month.
+      </p>
+      <div class="prod-chips">
+        <span class="prod-chip"><span data-icon="shield" data-size="12"></span> KSL-registered advocates</span>
+        <span class="prod-chip"><span data-icon="layers" data-size="12"></span> 24 practice areas</span>
+        <span class="prod-chip"><span data-icon="percent" data-size="12"></span> Fees shown up front</span>
+        <span class="prod-chip"><span data-icon="users" data-size="12"></span> 85,000 marketplace users</span>
+        <span class="prod-chip"><span data-icon="wallet" data-size="12"></span> 20% fee on client payments</span>
+      </div>
+      <div class="hero-cta" style="margin-top:24px">
+        <a class="btn btn-solid" href="#marketplace"><span data-icon="search" data-size="15"></span> Find a lawyer</a>
+        <a class="btn btn-line" href="#for-lawyers">Why KES 2,000 <span data-icon="arrow-right" data-size="14"></span></a>
+      </div>
+    </div>
+
+    <div class="law-herocard" id="featuredCard">
+      <div class="lhc-brand"><span data-icon="stamp" data-size="12"></span> BoraLaw · Featured counsel</div>
+      <div class="lhc-top">
+        <span class="avatar avatar-lg">WK</span>
+        <div class="lhc-id">
+          <b>Adv. Wanjiru Kamau</b>
+          <span>Partner · Kamau &amp; Njoroge Advocates</span>
+        </div>
+        <span class="badge badge-em"><span data-icon="check-circle" data-size="11"></span> Top rated</span>
+      </div>
+      <div class="lhc-rating"><span class="stars">★★★★★</span> 4.9 <span>· 128 client reviews</span></div>
+      <div class="lhc-specs">
+        <span class="chip">Family Law</span>
+        <span class="chip">Succession &amp; Probate</span>
+        <span class="chip">Mediation</span>
+      </div>
+      <div class="lhc-prices">
+        <div><span>Consultation</span><b>KES 3,500</b></div>
+        <div><span>Representation from</span><b>KES 25,000</b></div>
+        <div><span>Documents from</span><b>KES 8,000</b></div>
+      </div>
+      <div class="lhc-foot">
+        <span><span data-icon="map-pin" data-size="11"></span> Nairobi · 14 years</span>
+        <span class="lhc-pay" title="Accepted payments"><span data-icon="smartphone" data-size="12"></span><span data-icon="credit-card" data-size="12"></span><span data-icon="bank" data-size="12"></span></span>
+      </div>
+      <button class="btn btn-line btn-sm lhc-cta" data-profile="w1">View profile <span data-icon="arrow-right" data-size="13"></span></button>
+    </div>
+  </section>
+
+  <!-- ================= STAT STRIP ================= -->
+  <div class="pstats law-stats">
+    <div class="pstat"><span class="pstat-label">Marketplace users</span><span class="pstat-val em">85,000</span><span class="pstat-foot">Target 200,000 by end FY2027</span></div>
+    <div class="pstat"><span class="pstat-label">Practice areas</span><span class="pstat-val">24</span><span class="pstat-foot">Every speciality is a product</span></div>
+    <div class="pstat"><span class="pstat-label">Lawyer plan</span><span class="pstat-val sand">KES 2,000</span><span class="pstat-foot">Per month · auto-debit</span></div>
+    <div class="pstat"><span class="pstat-label">Average rating</span><span class="pstat-val">4.7<span class="pstat-unit">/5</span></span><span class="pstat-foot">Across verified profiles</span></div>
+  </div>
+
+  <!-- ================= SPECIALITIES ================= -->
+  <section class="prod-sec" id="specialities">
+    <div class="prod-sec-head">
+      <div>
+        <div class="eyebrow">Legal products</div>
+        <h2 class="serif">Every speciality, one shelf.</h2>
+        <p>Each practice area is a product on BoraLaw. Open one to see the
+          advocates who practise it, their rankings and what they charge.</p>
+      </div>
+      <span class="chip"><span data-icon="layers" data-size="11"></span> <b id="specCount">24</b> practice areas</span>
+    </div>
+    <div class="law-spec-grid" id="specGrid"></div>
+  </section>
+
+  <!-- ================= MARKETPLACE ================= -->
+  <section class="prod-sec" id="marketplace">
+    <div class="prod-sec-head">
+      <div>
+        <div class="eyebrow">Marketplace</div>
+        <h2 class="serif">Filter to the right advocate.</h2>
+        <p>Narrow by speciality, ranking or price. Fees are indicative and shown
+          before you book — BoraLaw keeps 20% of each payment, so no surprises on
+          either side.</p>
+      </div>
+      <span class="chip"><span data-icon="filter" data-size="11"></span> <b id="lawCount">12</b> advocates</span>
+    </div>
+
+    <div class="panel law-toolbar">
+      <div class="law-search">
+        <span data-icon="search" data-size="15"></span>
+        <input class="input" id="lawSearch" type="search" placeholder="Search a name, firm or speciality" aria-label="Search lawyers">
+      </div>
+      <div class="field">
+        <label class="label" for="lawSpec">Speciality</label>
+        <select class="select" id="lawSpec"></select>
+      </div>
+      <div class="field">
+        <label class="label" for="lawSort">Ranking</label>
+        <select class="select" id="lawSort">
+          <option value="recommended">Recommended</option>
+          <option value="rating">Highest rated</option>
+          <option value="reviews">Most reviewed</option>
+          <option value="experience">Most experienced</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="label" for="lawPrice">Consultation</label>
+        <select class="select" id="lawPrice">
+          <option value="any">Any price</option>
+          <option value="2500">Up to KES 2,500</option>
+          <option value="4000">Up to KES 4,000</option>
+          <option value="6000">Up to KES 6,000</option>
+          <option value="6001">Above KES 6,000</option>
+        </select>
+      </div>
+      <button class="btn btn-ghost btn-sm law-reset" id="lawReset"><span data-icon="refresh" data-size="13"></span> Reset</button>
+    </div>
+
+    <div class="law-grid" id="lawGrid"></div>
+  </section>
+
+  <!-- ================= HOW IT WORKS ================= -->
+  <section class="prod-sec">
+    <div class="prod-sec-head">
+      <div>
+        <div class="eyebrow">For clients</div>
+        <h2 class="serif">Three steps to counsel.</h2>
+      </div>
+      <span class="chip"><span data-icon="lock" data-size="11"></span> Payment held until the consultation is confirmed</span>
+    </div>
+    <div class="law-steps">
+      <div class="law-step">
+        <span class="law-step-no">01</span>
+        <b>Describe the matter</b>
+        <p>Pick the practice area and filter by ranking and price. Every profile
+          shows consultation, representation and document fees before you commit.</p>
+      </div>
+      <div class="law-step">
+        <span class="law-step-no">02</span>
+        <b>Book a consultation</b>
+        <p>Choose a video call, an office meeting or document drafting. The fee
+          is confirmed on screen, and the advocate sees the brief with your booking.</p>
+      </div>
+      <div class="law-step">
+        <span class="law-step-no">03</span>
+        <b>Pay and get a receipt</b>
+        <p>Pay by M-Pesa, Airtel Money, till, paybill, bank, card or crypto.
+          BoraLaw collects the payment, keeps a 20% service fee and remits the
+          balance to the advocate — the receipt shows the split.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOR LAWYERS ================= -->
+  <section class="prod-sec" id="for-lawyers">
+    <div class="prod-sec-head">
+      <div>
+        <div class="eyebrow">For lawyers</div>
+        <h2 class="serif">A practice, not just a profile.</h2>
+        <p>KES 2,000 a month puts your practice in front of a marketplace that
+          is already full of clients. Client payments run through BoraLaw, which
+          keeps a 20% service fee and remits the rest to you.</p>
+      </div>
+      <span class="chip"><span data-icon="repeat" data-size="11"></span> Auto-debit · cancel anytime</span>
+    </div>
+
+    <div class="law-lawyer-grid">
+      <div class="law-plan">
+        <div class="law-plan-top">
+          <span class="badge badge-sand">BoraLaw Practice</span>
+          <span class="status ok">Open for enrolment</span>
+        </div>
+        <div class="law-plan-price"><small>KES</small>2,000<span>/month</span></div>
+        <p class="law-plan-sub">Debited monthly from M-Pesa Global or the debit/credit
+          card you add at sign-up. No setup fee, no lock-in.</p>
+        <ul class="law-plan-list">
+          <li><span data-icon="check" data-size="12"></span> Verified profile with your specialities, position and KSL registration</li>
+          <li><span data-icon="check" data-size="12"></span> Transparent pricing for consultations, representation and documents</li>
+          <li><span data-icon="check" data-size="12"></span> Placement in marketplace search and speciality pages</li>
+          <li><span data-icon="check" data-size="12"></span> Client enquiries and bookings in one dashboard</li>
+          <li><span data-icon="check" data-size="12"></span> Every client payment collected by BoraLaw; 20% service fee deducted, the balance remitted to you</li>
+          <li><span data-icon="check" data-size="12"></span> Subscription receipts and monthly statements</li>
+        </ul>
+        <div class="law-plan-debit">
+          <span>Auto-debit via</span>
+          <span class="lc-pay"><span data-icon="smartphone" data-size="13"></span> M-Pesa Global <span data-icon="credit-card" data-size="13"></span> Visa / Mastercard</span>
+        </div>
+        <button class="btn btn-solid btn-block" id="planJoinBtn">Join BoraLaw <span data-icon="arrow-right" data-size="14"></span></button>
+        <p class="law-plan-fine">Demo: the first month is simulated in this browser. No recurring mandate is created.</p>
+      </div>
+
+      <div class="law-value-grid">
+        <div class="law-value">
+          <span class="law-value-ic"><span data-icon="users" data-size="16"></span></span>
+          <b>85,000 users already here</b>
+          <p>Your profile goes live inside a marketplace with an existing base of
+            clients searching for legal help — not an empty directory.</p>
+        </div>
+        <div class="law-value">
+          <span class="law-value-ic"><span data-icon="trending-up" data-size="16"></span></span>
+          <b>Target 200,000 by end FY2027</b>
+          <p>Subscriptions fund the growth plan that more than doubles the marketplace,
+            so the pool of potential clients keeps expanding under your profile.</p>
+        </div>
+        <div class="law-value">
+          <span class="law-value-ic"><span data-icon="megaphone" data-size="16"></span></span>
+          <b>Brand positioning &amp; marketing</b>
+          <p>Part of every subscription goes to campaigns that position BoraLaw as
+            the place to find counsel in Kenya — and put your practice in front of them.</p>
+        </div>
+        <div class="law-value">
+          <span class="law-value-ic"><span data-icon="cpu" data-size="16"></span></span>
+          <b>Software engineers on payroll</b>
+          <p>Developer salaries keep the marketplace fast, secure and improving:
+            search, bookings, receipts and the ledger behind every payment.</p>
+        </div>
+        <div class="law-value">
+          <span class="law-value-ic"><span data-icon="briefcase" data-size="16"></span></span>
+          <b>Business development &amp; sales</b>
+          <p>A dedicated team onboards clients and advocates, runs firm partnerships
+            and grows the demand that your subscription is buying into.</p>
+        </div>
+        <div class="law-value law-value-anchor">
+          <span class="law-value-ic sand"><span data-icon="stamp" data-size="16"></span></span>
+          <b>An anchor project for the profession</b>
+          <p>BoraLaw is presented as approved by the Kenya School of Law and as the
+            anchor project for increasing the impact of the legal industry in Kenya.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= JOIN / REGISTRATION ================= -->
+  <section class="prod-sec" id="join">
+    <div class="prod-sec-head">
+      <div>
+        <div class="eyebrow">Create an account</div>
+        <h2 class="serif">Two doors, one marketplace.</h2>
+        <p>Clients register to book. Lawyers register to publish a profile and
+          start the KES 2,000 monthly plan.</p>
+      </div>
+      <div class="law-tabs" role="tablist" aria-label="Registration type">
+        <button class="law-tab on" data-tab="client" role="tab" aria-selected="true">I need a lawyer</button>
+        <button class="law-tab" data-tab="lawyer" role="tab" aria-selected="false">I am a lawyer</button>
+      </div>
+    </div>
+
+    <div class="law-panel" id="clientPanel">
+      <form class="panel law-form" id="clientForm" novalidate>
+        <div class="panel-head">
+          <div>
+            <div class="panel-title">Client registration</div>
+            <div class="panel-sub">Tell us who you are and how you would like to pay.</div>
+          </div>
+          <span class="badge badge-em">Free</span>
+        </div>
+        <div class="panel-body">
+          <div class="form-grid">
+            <div class="field law-span-2">
+              <label class="label" for="clName">Full names</label>
+              <input class="input" id="clName" autocomplete="name" placeholder="e.g. Amani Wanjiku Otieno">
+            </div>
+            <div class="field">
+              <label class="label" for="clPhysical">Physical address</label>
+              <input class="input" id="clPhysical" placeholder="Street, building, town">
+            </div>
+            <div class="field">
+              <label class="label" for="clPostal">Postal address</label>
+              <input class="input" id="clPostal" placeholder="P.O. Box 1234 · Nairobi">
+            </div>
+            <div class="field law-span-2">
+              <label class="label" for="clSpec">Legal speciality you want advice on</label>
+              <select class="select" id="clSpec"></select>
+            </div>
+          </div>
+
+          <div class="law-subhead"><span data-icon="wallet" data-size="13"></span> Payment details for consultations</div>
+          <div class="form-grid">
+            <div class="field">
+              <label class="label" for="clMpesa">M-Pesa / Airtel number</label>
+              <input class="input" id="clMpesa" inputmode="tel" placeholder="07XX XXX XXX">
+            </div>
+            <div class="field">
+              <label class="label" for="clCard">Debit / credit card <small>last 4 kept</small></label>
+              <input class="input" id="clCard" inputmode="numeric" placeholder="•••• •••• •••• 1234">
+            </div>
+            <div class="field law-span-2">
+              <label class="label" for="clCrypto">Crypto wallet <small>demo address</small></label>
+              <input class="input" id="clCrypto" placeholder="USDT / BTC wallet address">
+            </div>
+          </div>
+
+          <div class="note" style="margin-top:14px">
+            <span data-icon="info" data-size="12"></span>
+            <span>Demo only: details stay in this browser. Do not enter a real card
+              number — only the last four digits are stored.</span>
+          </div>
+          <div class="law-form-foot">
+            <span class="small dim">No payment is taken to create a client account.</span>
+            <button class="btn btn-solid" type="submit" id="clientSubmit">Create client account</button>
+          </div>
+        </div>
+      </form>
+      <div class="law-success panel" id="clientResult" hidden></div>
+    </div>
+
+    <div class="law-panel" id="lawyerPanel" hidden>
+      <form class="panel law-form" id="lawyerForm" novalidate>
+        <div class="panel-head">
+          <div>
+            <div class="panel-title">Lawyer registration</div>
+            <div class="panel-sub">Profile, pricing, payment details and the KES 2,000 monthly plan.</div>
+          </div>
+          <span class="badge badge-sand">KES 2,000 / month</span>
+        </div>
+        <div class="panel-body">
+
+          <div class="law-form-step">1 · Practice profile</div>
+          <div class="form-grid">
+            <div class="field">
+              <label class="label" for="lwName">Full names of the lawyer</label>
+              <input class="input" id="lwName" autocomplete="name" placeholder="e.g. Adv. Wanjiru Kamau">
+            </div>
+            <div class="field">
+              <label class="label" for="lwEmail">Email address</label>
+              <input class="input" id="lwEmail" type="email" autocomplete="email" placeholder="name@firm.co.ke">
+            </div>
+            <div class="field">
+              <label class="label" for="lwFirm">Legal firm</label>
+              <input class="input" id="lwFirm" placeholder="e.g. Kamau & Njoroge Advocates">
+            </div>
+            <div class="field">
+              <label class="label" for="lwPosition">Position</label>
+              <select class="select" id="lwPosition">
+                <option value="">Select position</option>
+                <option>Managing Partner</option>
+                <option>Partner</option>
+                <option>Senior Associate</option>
+                <option>Associate</option>
+                <option>Sole Practitioner</option>
+                <option>Legal Consultant</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="label" for="lwReg">KSL / legal registration no.</label>
+              <input class="input" id="lwReg" placeholder="e.g. KSL/ADV/2019/••••">
+            </div>
+            <div class="field">
+              <label class="label" for="lwPhysical">Physical address</label>
+              <input class="input" id="lwPhysical" placeholder="Street, building, town">
+            </div>
+            <div class="field law-span-2">
+              <label class="label" for="lwPostal">Postal address</label>
+              <input class="input" id="lwPostal" placeholder="P.O. Box 1234 · Nairobi">
+            </div>
+          </div>
+
+          <div class="law-form-step">2 · Specialities and pricing</div>
+          <div class="field">
+            <label class="label">Areas of law <small>choose up to four</small></label>
+            <div class="law-spec-picker" id="lawSpecPicker"></div>
+          </div>
+          <div class="form-grid" style="margin-top:14px">
+            <div class="field">
+              <label class="label" for="lwConsult">Consultation fee <small>KES</small></label>
+              <input class="input" id="lwConsult" inputmode="numeric" placeholder="3500">
+            </div>
+            <div class="field">
+              <label class="label" for="lwRep">Legal speciality &amp; representation <small>from KES</small></label>
+              <input class="input" id="lwRep" inputmode="numeric" placeholder="25000">
+            </div>
+            <div class="field law-span-2">
+              <label class="label" for="lwDocs">Documents prepared <small>from KES</small></label>
+              <input class="input" id="lwDocs" inputmode="numeric" placeholder="8000">
+            </div>
+          </div>
+
+          <div class="law-form-step">3 · How clients pay you</div>
+          <div class="form-grid">
+            <div class="field">
+              <label class="label" for="lwMpesa">M-Pesa / Airtel number</label>
+              <input class="input" id="lwMpesa" inputmode="tel" placeholder="07XX XXX XXX">
+            </div>
+            <div class="field">
+              <label class="label" for="lwTill">Till number</label>
+              <input class="input" id="lwTill" inputmode="numeric" placeholder="e.g. 5248910">
+            </div>
+            <div class="field">
+              <label class="label" for="lwPaybill">Paybill number</label>
+              <input class="input" id="lwPaybill" inputmode="numeric" placeholder="e.g. 247247">
+            </div>
+            <div class="field">
+              <label class="label" for="lwBankName">Bank name &amp; branch</label>
+              <input class="input" id="lwBankName" placeholder="e.g. Stanbic · Westlands">
+            </div>
+            <div class="field">
+              <label class="label" for="lwBankAcct">Bank account</label>
+              <input class="input" id="lwBankAcct" inputmode="numeric" placeholder="Account number">
+            </div>
+            <div class="field">
+              <label class="label" for="lwCard">Debit / credit card <small>last 4 kept</small></label>
+              <input class="input" id="lwCard" inputmode="numeric" placeholder="•••• •••• •••• 1234">
+            </div>
+            <div class="field law-span-2">
+              <label class="label" for="lwCrypto">Crypto wallet <small>demo address</small></label>
+              <input class="input" id="lwCrypto" placeholder="USDT / BTC wallet address">
+            </div>
+          </div>
+
+          <div class="law-form-step">4 · KES 2,000 monthly subscription</div>
+          <div class="law-debit-box">
+            <div class="law-debit-copy">
+              <b>Auto-debit method</b>
+              <span>Charged on the day you join, then monthly. Used only for the subscription.</span>
+            </div>
+            <div class="law-debit-opts">
+              <label class="law-radio"><input type="radio" name="lawDebit" value="mpesa" checked><span><span data-icon="smartphone" data-size="13"></span> M-Pesa Global</span></label>
+              <label class="law-radio"><input type="radio" name="lawDebit" value="card"><span><span data-icon="credit-card" data-size="13"></span> Debit / credit card</span></label>
+            </div>
+            <div class="law-debit-total"><span>First debit today</span><b>KES 2,000.00</b></div>
+          </div>
+          <label class="law-authorise">
+            <input type="checkbox" id="lawAuthorise">
+            <span>I authorise BoraLaw to debit KES 2,000 monthly from the method above
+              until I cancel. Demo only — no mandate is created.</span>
+          </label>
+
+          <div class="note" style="margin-top:14px">
+            <span data-icon="lock" data-size="12"></span>
+            <span>Details stay in this browser. Only the last four card digits are
+              kept; never enter a real card number in this demo.</span>
+          </div>
+          <div class="law-form-foot">
+            <span class="small dim">Publishing starts the monthly plan.</span>
+            <button class="btn btn-solid" type="submit" id="lawyerSubmit"><span data-icon="check-circle" data-size="14"></span> Publish profile · pay KES 2,000</button>
+          </div>
+        </div>
+      </form>
+      <div class="law-success panel" id="lawyerResult" hidden></div>
+    </div>
+  </section>
+
+  <div class="prod-foot">
+    <span>BoraLaw is a demo product inside Bora. Lawyers, firms, ratings,
+      fees, user counts, approvals and the 20% service fee split are
+      illustrative and simulated. No legal service is offered, no subscription
+      mandate is created and no money moves. Not affiliated with the Kenya
+      School of Law. Payment details stay in this browser; only the last four
+      card digits are stored.</span>
+    <span><a href="loyalty.html">Bora Rewards</a> · <a href="savings.html">Bora Save</a> · <a href="church.html">Bora Give</a> · <a href="index.html">Bora</a></span>
+  </div>
+</main>
+
+<!-- ================= PROFILE MODAL ================= -->
+<div class="modal" id="lawProfileModal" aria-hidden="true">
+  <div class="modal-head">
+    <div>
+      <div class="eyebrow">BoraLaw profile</div>
+      <h3 id="profileName">Advocate</h3>
+    </div>
+    <button class="x-btn" data-close aria-label="Close"><span data-icon="x" data-size="14"></span></button>
+  </div>
+  <div class="modal-body" id="profileBody"></div>
+  <div class="modal-foot" id="profileFoot"></div>
+</div>
+
+<!-- ================= BOOKING MODAL ================= -->
+<div class="modal" id="lawBookModal" aria-hidden="true">
+  <div class="modal-head">
+    <div>
+      <div class="eyebrow">Book a consultation</div>
+      <h3 id="bookTitle">Confirm booking</h3>
+    </div>
+    <button class="x-btn" data-close aria-label="Close"><span data-icon="x" data-size="14"></span></button>
+  </div>
+  <div class="modal-body" id="bookBody"></div>
+  <div class="modal-foot" id="bookFoot"></div>
+</div>
+
+<script src="assets/js/zs-icons.js?v=2"></script>
+<script src="assets/js/zs-core.js"></script>
+<script src="assets/js/zs-stk.js?v=4"></script>
+<script src="assets/js/zs-alt.js?v=3"></script>
+<script src="assets/js/boralaw.js?v=3"></script>
+</body>
+</html>

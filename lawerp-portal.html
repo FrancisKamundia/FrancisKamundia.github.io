@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client portal · Bora Law ERP</title>
+<meta name="theme-color" content="#04140f">
+<meta name="description" content="Bora Law ERP client portal — sign in with a one-time link to see your matters and key dates, documents shared by the firm, invoices with M-PESA payment, your trust ledger and a message thread with the firm.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32.png">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/products.css?v=4">
+<link rel="stylesheet" href="assets/css/lawerp-portal.css">
+</head>
+<body class="prod-body lp-page">
+
+<header class="prod-top">
+  <div class="prod-top-inner">
+    <a class="brand" href="index.html" aria-label="Bora home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M7.5 12.5a9 9 0 0 1 14.2-4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24.5 19.5a9 9 0 0 1-14.2 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M21.7 4.6v4h-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10.3 27.4v-4h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-word">Bora</span>
+    </a>
+    <nav class="prod-nav" aria-label="Products">
+      <a href="boralawerp.html">Law ERP</a>
+      <a href="boralaw.html">BoraLaw</a>
+      <a href="apps.html">Apps</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="prod-top-actions">
+      <a class="btn btn-line btn-sm" href="lawerp.html">Firm workspace</a>
+    </div>
+  </div>
+</header>
+
+<main class="lp-wrap" id="lpRoot"></main>
+
+<div class="modal lp-modal" id="lpModal" role="dialog" aria-modal="true" aria-labelledby="lpMTitle" aria-hidden="true">
+  <div class="modal-head">
+    <h3 id="lpMTitle"></h3>
+    <button class="x-btn" data-act="lp-close-modal" type="button" aria-label="Close"><span data-icon="x" data-size="15"></span></button>
+  </div>
+  <div class="modal-body" id="lpMBody"></div>
+  <div class="modal-foot" id="lpMFoot"></div>
+</div>
+
+<footer class="lp-foot">
+  <div class="lp-foot-inner">
+    <span>© 2026 Bora · Bora Law ERP client portal is an interactive demo — no real money moves and no client files leave this browser.</span>
+    <nav aria-label="Footer"><a href="boralawerp.html">Bora Law ERP</a><a href="lawerp.html">Firm workspace</a><a href="apps.html">Apps</a></nav>
+  </div>
+</footer>
+
+<script src="assets/js/zs-icons.js?v=2"></script>
+<script src="assets/js/zs-core.js"></script>
+<script src="assets/js/lawerp-portal.js"></script>
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rewards · Bora</title>
+<meta name="theme-color" content="#04140f">
+<meta name="description" content="Bora Rewards — one loyalty pass for participating stores in Kenyan malls and Jaza Supermarkets shoppers. Earn at the till, redeem in seconds.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32.png">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/products.css">
+</head>
+<body class="prod-body">
+
+<header class="prod-top">
+  <div class="prod-top-inner">
+    <a class="brand" href="index.html" aria-label="Bora home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M7.5 12.5a9 9 0 0 1 14.2-4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24.5 19.5a9 9 0 0 1-14.2 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M21.7 4.6v4h-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10.3 27.4v-4h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-word">Bora</span>
+    </a>
+    <nav class="prod-nav" aria-label="Products">
+      <a href="about.html">About</a>
+      <a href="wallet.html">Wallet</a>
+      <a href="loyalty.html" class="on" aria-current="page">Rewards</a>
+      <a href="savings.html">Save</a>
+      <a href="church.html">Give</a>
+      <a href="boralaw.html">Law</a>
+      <a href="boralawerp.html">Law ERP</a>
+      <a href="rotary.html">Rotary</a>
+      <a href="borapay.html">Pay</a>
+      <a href="cards.html">Cards</a>
+      <a href="apps.html">Apps</a>
+    </nav>
+    <div class="prod-top-actions">
+      <a class="btn btn-line btn-sm" href="index.html">Back to site</a>
+      <a class="btn btn-solid btn-sm" href="rewards-login.html"><span data-icon="gift" data-size="13"></span> <span class="btn-label">Sign in</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="prod-main">
+
+  <section class="prod-hero">
+    <div>
+      <div class="eyebrow">Loyalty · Malls &amp; Jaza</div>
+      <h1 class="prod-title serif">Points on<br>every <em>errand.</em></h1>
+      <p class="prod-lede">
+        One rewards pass for the shops you already visit — participating stores
+        inside Kenyan malls, and every Jaza Supermarkets branch. Earn at the till,
+        redeem before you leave the car park, and keep the balance on the same
+        account that holds your wallet.
+      </p>
+      <div class="prod-chips">
+        <span class="prod-chip"><span data-icon="percent" data-size="12"></span> 1 point per KES 100</span>
+        <span class="prod-chip"><span data-icon="store" data-size="12"></span> Jaza launch: 2× points</span>
+        <span class="prod-chip"><span data-icon="smartphone" data-size="12"></span> No app install</span>
+      </div>
+      <div class="hero-cta" style="margin-top:24px">
+        <button class="btn btn-solid" id="scanBtn"><span data-icon="scan" data-size="15"></span> Scan a receipt</button>
+        <a class="btn btn-line" href="#rewards">See rewards <span data-icon="arrow-right" data-size="14"></span></a>
+      </div>
+    </div>
+
+    <div class="paper pass" id="passCard">
+      <div class="paper-inner">
+        <div class="pass-top">
+          <div>
+            <div class="pass-brand">Bora Rewards · Kenya</div>
+            <div class="pass-name" id="passName">Amina Wanjiru</div>
+          </div>
+          <span class="pass-tier" id="passTier">Kijani</span>
+        </div>
+
+        <div class="pass-mid">
+          <div class="pass-pts"><span id="passPoints">3,480</span><small>POINTS AVAILABLE</small></div>
+          <div class="pass-qr" id="passQr"></div>
+        </div>
+
+        <div class="pass-meta"><span id="passPhone">0712 ••• 102</span><span>Member since Feb 2026</span></div>
+        <div class="pass-barcode" aria-hidden="true"></div>
+
+        <div class="tier">
+          <div class="tier-head"><span id="tierNote">1,020 points to Dhahabu</span><b id="tierPct">25%</b></div>
+          <div class="tier-bar"><i id="tierBar" style="width:25%"></i></div>
+          <div class="tier-marks"><span>MWANZO</span><span>KIJANI</span><span>DHAHABU</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="prod-sec">
+    <div class="prod-sec-head">
+      <div>
+        <div class="eyebrow">Two programmes, one pass</div>
+        <h2 class="serif">Where you earn.</h2>
+        <p>Show the pass or hand over the phone number. Points post at the till and
+          land here within seconds.</p>
+      </div>
+      <div class="ptabs" role="tablist" aria-label="Rewards programmes">
+        <button class="ptab on" data-prog="mall" role="tab" aria-selected="true">Mall stores</button>
+        <button class="ptab" data-prog="jaza" role="tab" aria-selected="false">Jaza Supermarkets</button>
+      </div>
+    </div>
+
+    <div class="prod-grid">
+      <div class="panel panel-pad" id="mallPanel">
+        <p class="panel-lead">
+          <b>Visitors of shops in Kenyan malls.</b> Earn 1 point per KES 100 at any
+          participating store, across three malls to start. Points post to the pass
+          instantly, and the store settles the value with Bora weekly.
+        </p>
+        <div class="partner-grid" style="margin-top:18px">
+          <div class="partner"><span data-icon="store" data-size="14"></span><b>Tende Coffee</b><span>Food &amp; drink · Karen</span></div>
+          <div class="partner"><span data-icon="book" data-size="14"></span><b>Mavuno Books</b><span>Books &amp; stationery</span></div>
+          <div class="partner"><span data-icon="box" data-size="14"></span><b>Nia Shoes</b><span>Footwear · Westlands</span></div>
+          <div class="partner"><span data-icon="gift" data-size="14"></span><b>Zawadi Gifts</b><span>Gifting · Nakuru</span></div>
+          <div class="partner"><span data-icon="activity" data-size="14"></span><b>Rift Sports</b><span>Sportswear · Karen</span></div>
+          <div class="partner"><span data-icon="heart" data-size="14"></span><b>Bahari Pharmacy</b><span>Health &amp; beauty</span></div>
+          <div class="partner"><span data-icon="sun" data-size="14"></span><b>Sanaa Studio</b><span>Prints &amp; framing</span></div>
+          <div class="partner"><span data-icon="users" data-size="14"></span><b>Kijani Kids</b><span>Family · Westlands</span></div>
+        </div>
+        <div class="mall-strip">
+          <span class="chip"><span data-icon="map-pin" data-size="11"></span> Mwangaza Mall · Karen</span>
+          <span class="chip"><span data-icon="map-pin" data-size="11"></span> Mwangaza Mall · Westlands</span>
+          <span class="chip"><span data-icon="map-pin" data-size="11"></span> Mwangaza Mall · Nakuru</span>
+        </div>
+      </div>
+
+      <div class="panel panel-pad" id="jazaPanel" hidden>
+        <p class="panel-lead">
+          <b>Jaza Supermarkets shoppers.</b> Every grocery run earns at 2× for the
+          launch quarter. Scan the till slip or enter the total — the points land
+          before you pack the boot.
+        </p>
+        <div class="op-list" style="margin-top:16px">
+          <div class="op-row"><span>Base earn</span><b>1 pt / KES 100</b></div>
+          <div class="op-row"><span>Launch multiplier</span><b>×2 until 31 Dec</b></div>
+          <div class="op-row"><span>Fresh &amp; bakery</span><b>Counts double</b></div>
+          <div class="op-row"><span>Till slip needed</span><b>No — phone number is enough</b></div>
+        </div>
+        <div class="mall-strip">
+          <span class="chip"><span data-icon="map-pin" data-size="11"></span> Jaza · Kilimani</span>
+          <span class="chip"><span data-icon="map-pin" data-size="11"></span> Jaza · Ngong Road</span>
+          <span class="chip"><span data-icon="map-pin" data-size="11"></span> Jaza · Westlands</span>
+          <span class="chip"><span data-icon="map-pin" data-size="11"></span> Jaza · Nakuru CBD</span>
+        </div>
+        <button class="btn btn-line btn-sm" id="jazaScan" style="margin-top:16px">
+          <span data-icon="scan" data-size="13"></span> Link a Jaza till slip
+        </button>
+      </div>
+
+      <div class="prod-col">
+        <div class="panel">
+          <div class="panel-head">
+            <div><div class="panel-title">Your activity</div><div class="panel-sub" id="rewCount">Last 30 days</div></div>
+            <a class="btn btn-quiet btn-sm" href="#rewards">Redeem</a>
+          </div>
+          <div class="panel-body" id="rewList" style="padding-top:6px"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div><div class="panel-title">Programme books</div><div class="panel-sub">Operator view · demo</div></div>
+            <span class="badge badge-em">Live</span>
+          </div>
+          <div class="panel-body">
+            <div class="op-list">
+              <div class="op-row"><span>Members on the pass</span><b>42,180</b></div>
+              <div class="op-row"><span>Points issued this month</span><b>8.42M</b></div>
+              <div class="op-row"><span>Redemption rate</span><b>61%</b></div>
+              <div class="op-row"><span>Breakage (expired)</span><b>12%</b></div>
+              <div class="op-row"><span>Store settlement</span><b>Weekly · T+3</b></div>
+            </div>
+            <div class="note" style="margin-top:14px">
+              <span data-icon="info" data-size="12"></span>
+              <span>Every point issued carries the till, store and timestamp, so the
+                programme settles against the same ledger as the collections.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="prod-sec" id="rewards">
+    <div class="prod-sec-head">
+      <div>
+        <div class="eyebrow">Spend them</div>
+        <h2 class="serif">Small rewards, same day.</h2>
+        <p>Vouchers issue a code you can use at the till. Donations go straight to
+          the bursary — no points left to expire.</p>
+      </div>
+      <span class="chip"><span data-icon="clock" data-size="11"></span> Points expire after 12 quiet months</span>
+    </div>
+    <div class="reward-grid" id="rewardGrid"></div>
+  </section>
+
+  <div class="prod-foot">
+    <span>Bora Rewards is a demo programme. Points have no cash value and no
+      real purchase, voucher or donation occurs. Not affiliated with Jaza
+      Supermarkets or any mall operator; store names are illustrative.</span>
+    <span><a href="savings.html">Put the savings aside</a> · <a href="church.html">Give to a church</a> · <a href="index.html">Bora</a></span>
+  </div>
+</main>
+
+<div class="modal" id="scanModal" aria-hidden="true">
+  <div class="modal-head">
+    <div>
+      <div class="eyebrow">Earn points</div>
+      <h3>Log a receipt</h3>
+    </div>
+    <button class="x-btn" data-close aria-label="Close"><span data-icon="x" data-size="14"></span></button>
+  </div>
+  <div class="modal-body">
+    <div class="field">
+      <label class="label" for="scanStore">Where did you shop?</label>
+      <select class="select" id="scanStore">
+        <optgroup label="Jaza Supermarkets · 2× points">
+          <option value="jaza" data-mult="2">Jaza · Kilimani</option>
+          <option value="jaza" data-mult="2">Jaza · Ngong Road</option>
+          <option value="jaza" data-mult="2">Jaza · Westlands</option>
+          <option value="jaza" data-mult="2">Jaza · Nakuru CBD</option>
+        </optgroup>
+        <optgroup label="Mall stores · 1× points">
+          <option value="mall">Tende Coffee · Karen</option>
+          <option value="mall">Mavuno Books · Karen</option>
+          <option value="mall">Nia Shoes · Westlands</option>
+          <option value="mall">Zawadi Gifts · Nakuru</option>
+          <option value="mall">Rift Sports · Karen</option>
+          <option value="mall">Bahari Pharmacy · Westlands</option>
+        </optgroup>
+      </select>
+    </div>
+    <div class="form-grid" style="margin-top:14px">
+      <div class="field">
+        <label class="label" for="scanAmount">Receipt total (KES)</label>
+        <input class="input" id="scanAmount" inputmode="numeric" placeholder="1,250">
+      </div>
+      <div class="field">
+        <label class="label" for="scanDate">Date</label>
+        <input class="input" id="scanDate" type="date">
+      </div>
+    </div>
+    <div class="note" style="margin-top:14px">
+      <span data-icon="info" data-size="12"></span>
+      <span>Demo entry: no photo is uploaded and no till is contacted. Points
+        calculate as total ÷ 100, doubled at Jaza.</span>
+    </div>
+  </div>
+  <div class="modal-foot">
+    <button class="btn btn-ghost" data-close>Cancel</button>
+    <button class="btn btn-solid" id="scanAdd"><span data-icon="plus" data-size="14"></span> Add points</button>
+  </div>
+</div>
+
+<div class="modal" id="redeemModal" aria-hidden="true">
+  <div class="modal-head">
+    <div>
+      <div class="eyebrow">Redeem</div>
+      <h3 id="redeemTitle">Claim reward</h3>
+    </div>
+    <button class="x-btn" data-close aria-label="Close"><span data-icon="x" data-size="14"></span></button>
+  </div>
+  <div class="modal-body" id="redeemBody"></div>
+  <div class="modal-foot" id="redeemFoot">
+    <button class="btn btn-ghost" data-close>Not yet</button>
+    <button class="btn btn-solid" id="redeemConfirm">Redeem points</button>
+  </div>
+</div>
+
+<script src="assets/js/zs-icons.js?v=2"></script>
+<script src="assets/js/zs-core.js"></script>
+<script src="assets/js/loyalty.js"></script>
+</body>
+</html>

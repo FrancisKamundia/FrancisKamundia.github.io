@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virtual Cards · Bora Pay · Bora</title>
+<meta name="theme-color" content="#04140f">
+<meta name="description" content="Bora Pay virtual Visa and Mastercard debit and credit cards for individuals and corporate teams — funded from the wallet, in KES, USD, EUR or GBP.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32.png">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/products.css">
+<link rel="stylesheet" href="assets/css/cards.css?v=3">
+</head>
+<body class="prod-body cards-body">
+
+<header class="prod-top">
+  <div class="prod-top-inner">
+    <a class="brand" href="index.html" aria-label="Bora home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M7.5 12.5a9 9 0 0 1 14.2-4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24.5 19.5a9 9 0 0 1-14.2 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M21.7 4.6v4h-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10.3 27.4v-4h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-word">Bora</span>
+    </a>
+    <nav class="prod-nav" aria-label="Products">
+      <a href="about.html">About</a>
+      <a href="wallet.html">Wallet</a>
+      <a href="loyalty.html">Rewards</a>
+      <a href="savings.html">Save</a>
+      <a href="church.html">Give</a>
+      <a href="boralaw.html">Law</a>
+      <a href="boralawerp.html">Law ERP</a>
+      <a href="rotary.html">Rotary</a>
+      <a href="borapay.html">Pay</a>
+      <a href="cards.html" class="on" aria-current="page">Cards</a>
+      <a href="apps.html">Apps</a>
+    </nav>
+    <div class="prod-top-actions">
+      <a class="btn btn-line btn-sm" href="borapay.html">Back to Bora Pay</a>
+      <a class="btn btn-solid btn-sm" href="signin.html"><span data-icon="log-in" data-size="13"></span> <span class="btn-label">Sign in</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="prod-main cards-main">
+
+  <section class="cards-hero">
+    <div>
+      <div class="eyebrow">Bora Pay · Virtual Debit &amp; Credit Cards</div>
+      <h1 class="prod-title serif">Every currency,<br>a card that <em>matches.</em></h1>
+      <p class="prod-lede">
+        Issue Visa and Mastercard virtual cards in KES, USD, EUR or GBP. Fund a debit
+        card from your wallet, pay club dues with a credit card, or run an entire team
+        from the corporate Bora Pay account.
+      </p>
+      <div class="prod-chips">
+        <span class="prod-chip"><span data-icon="credit-card" data-size="12"></span> Visa &amp; Mastercard</span>
+        <span class="prod-chip"><span data-icon="globe" data-size="12"></span> KES · USD · EUR · GBP</span>
+        <span class="prod-chip"><span data-icon="percent" data-size="12"></span> 1.5% per transaction</span>
+        <span class="prod-chip"><span data-icon="repeat" data-size="12"></span> 3.5% forex markup</span>
+      </div>
+      <div class="cards-hero-actions">
+        <button class="btn btn-solid" data-open="issue-personal"><span data-icon="plus" data-size="14"></span> Issue a virtual card</button>
+        <a class="btn btn-line" href="#personal"><span data-icon="wallet" data-size="14"></span> Fund from wallet</a>
+      </div>
+      <div class="cards-signed" id="signedChip"></div>
+    </div>
+
+    <div class="cards-hero-visual" aria-hidden="true">
+      <div class="cards-stack" id="heroCards"></div>
+      <div class="cards-hero-note">
+        <span class="live-dot"></span>
+        Demo cards · no real card number, no real money
+      </div>
+    </div>
+  </section>
+
+  <section class="cards-stats" id="cardsStats" aria-label="Card overview"></section>
+
+  <div class="cards-switch" role="tablist" aria-label="Account type" id="modeTabs">
+    <button role="tab" data-mode="personal" class="on" aria-selected="true">
+      <span data-icon="user" data-size="15"></span> Personal
+      <small>Fund your own cards from the wallet</small>
+    </button>
+    <button role="tab" data-mode="corporate" aria-selected="false">
+      <span data-icon="briefcase" data-size="15"></span> Corporate
+      <small>Employees, retail customers and approvals</small>
+    </button>
+  </div>
+
+  <section id="personalPanel" class="cards-panel" aria-label="Personal virtual cards"></section>
+  <section id="corporatePanel" class="cards-panel" aria-label="Corporate virtual cards" hidden></section>
+
+  <section class="prod-sec cards-rules" id="feeGrid" aria-label="Fees and currencies">
+    <div class="prod-sec-head">
+      <div>
+        <div class="eyebrow">Charges, stated up front</div>
+        <h2 class="serif">Two fees. No surprises.</h2>
+      </div>
+      <p>Every card movement shows its fee before you confirm. Foreign-currency payments carry both the transaction fee and the forex markup.</p>
+    </div>
+    <div class="cards-fee-grid">
+      <article class="cards-fee-card">
+        <span class="cf-ic"><span data-icon="percent" data-size="18"></span></span>
+        <b>1.5%</b>
+        <span>per card transaction</span>
+        <p>Charged on purchases, wallet funding, dues and corporate allocations. Shown as a separate line on every receipt.</p>
+      </article>
+      <article class="cards-fee-card">
+        <span class="cf-ic sand"><span data-icon="repeat" data-size="18"></span></span>
+        <b>3.5%</b>
+        <span>forex markup</span>
+        <p>Added when the card currency is not KES. The demo converts at a fixed rate, and the markup is receipted with the fee.</p>
+      </article>
+      <article class="cards-fee-card cards-fee-wide">
+        <span class="cf-ic sky"><span data-icon="globe" data-size="18"></span></span>
+        <b>Issued in four currencies</b>
+        <span>KES · USD · EUR · GBP</span>
+        <div class="cards-rates" id="rateTable"></div>
+      </article>
+    </div>
+    <p class="cards-fine">
+      Demo rates are fixed for illustration and are not live FX. Visa and Mastercard are shown as the demo
+      network providers; no card scheme is contacted and no card is issued.
+    </p>
+  </section>
+
+  <section class="prod-sec cards-outbox" id="mailSection" aria-label="Email notifications">
+    <div class="prod-sec-head">
+      <div>
+        <div class="eyebrow">Notifications</div>
+        <h2 class="serif">Every transaction, emailed.</h2>
+      </div>
+      <p>Each action writes a demo email to the address used at sign-up. Nothing leaves the browser; this outbox is the delivery record.</p>
+    </div>
+    <div id="mailPanel"></div>
+  </section>
+
+</main>
+
+<footer class="cards-foot">
+  <div class="af-left">
+    <span class="brand-word">Bora</span>
+    <span class="foot-demo">Interactive concept · demo cards, demo data, no real money moves</span>
+  </div>
+  <div class="af-links">
+    <a href="borapay.html">Bora Pay</a>
+    <a href="wallet.html">Wallet</a>
+    <a href="apps.html">Apps</a>
+    <a href="index.html">Home</a>
+  </div>
+</footer>
+
+<div class="cards-modal" id="cardsModal" aria-hidden="true"></div>
+<div class="toast-wrap" id="cardsToasts"></div>
+
+<script src="assets/js/zs-icons.js"></script>
+<script src="assets/js/zs-core.js"></script>
+<script src="assets/js/zs-cards.js?v=1"></script>
+<script src="assets/js/cards-page.js?v=2"></script>
+</body>
+</html>

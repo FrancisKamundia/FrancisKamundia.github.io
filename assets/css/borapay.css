@@ -1,0 +1,158 @@
+/* ============================================================
+   Bora Pay — Payments, Collections & Auto-recon
+   Builds on products.css tokens. Four modules (Collect,
+   Reconcile, Wallet, Cards) as cards, then the day-closes steps.
+   ============================================================ */
+
+.zp-modules {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 8px;
+}
+.zp-module {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 24px 22px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-l);
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(16, 185, 129, 0.10), transparent 55%),
+    var(--ink-850);
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.zp-module:hover {
+  border-color: rgba(52, 211, 153, 0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 24px 50px -40px rgba(9, 45, 34, 0.25);
+}
+.zp-mod-ic {
+  width: 46px; height: 46px;
+  border-radius: 12px;
+  display: grid; place-items: center;
+  background: var(--em-wash);
+  color: var(--em-bright);
+  border: 1px solid rgba(16, 185, 129, 0.24);
+}
+.zp-module h3 { font-size: 26px; line-height: 1.05; }
+.zp-module .zp-kicker {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dim);
+  margin-top: -10px;
+}
+.zp-module p { font-size: 13px; line-height: 1.6; color: var(--text-2); }
+.zp-mod-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.zp-mod-list li { display: flex; align-items: flex-start; gap: 8px; font-size: 12px; color: var(--muted); line-height: 1.45; }
+.zp-mod-list .ic { color: var(--em-bright); flex: 0 0 auto; margin-top: 2px; }
+.zp-mod-cta { margin-top: auto; }
+
+.zp-steps {
+  list-style: none;
+  margin: 30px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--r-l);
+  overflow: hidden;
+}
+.zp-step {
+  display: flex;
+  gap: 14px;
+  padding: 20px 20px;
+  background: var(--ink-850);
+}
+.zp-step-n {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--em-bright);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  border-radius: 8px;
+  width: 30px; height: 30px;
+  display: grid; place-items: center;
+  flex: 0 0 auto;
+}
+.zp-step b { display: block; font-size: 13px; margin-bottom: 3px; }
+.zp-step p { font-size: 11.5px; line-height: 1.5; color: var(--muted); margin: 0; }
+
+.zp-band {
+  margin-top: 54px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px 34px;
+  border-radius: var(--r-l);
+  border: 1px solid rgba(16, 185, 129, 0.26);
+  background:
+    radial-gradient(120% 120% at 100% 0%, rgba(16, 185, 129, 0.14), transparent 60%),
+    linear-gradient(160deg, #ffffff, #f3f9f5);
+}
+.zp-band h2 { font-size: clamp(24px, 2.6vw, 32px); }
+.zp-band p { color: var(--muted); font-size: 12.5px; margin-top: 6px; max-width: 520px; line-height: 1.6; }
+.zp-band-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* ---------- hero mini panel ---------- */
+.zp-mini {
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-l);
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+  box-shadow: 0 28px 60px -44px rgba(9, 45, 34, 0.25);
+}
+.zp-mini-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+.zp-mini-head b { color: var(--em-bright); font-family: var(--mono); }
+.zp-mini-row {
+  display: grid;
+  grid-template-columns: 30px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.zp-mini-row:last-of-type { border-bottom: 0; }
+.zp-mini-ic {
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--em-wash);
+  color: var(--em-bright);
+}
+.zp-mini-row b { display: block; font-size: 12px; font-weight: 550; }
+.zp-mini-row span { display: block; font-size: 10px; color: var(--dim); margin-top: 1px; }
+.zp-mini-row em { font-style: normal; font-family: var(--mono); font-size: 11px; color: var(--text-2); }
+.zp-mini-foot {
+  display: flex;
+  gap: 18px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--line);
+  font-size: 10.5px;
+  color: var(--muted);
+}
+.zp-mini-foot b { color: var(--em-bright); font-family: var(--mono); }
+
+@media (max-width: 900px) {
+  .zp-modules { grid-template-columns: 1fr; }
+  .zp-steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  .zp-band { padding: 24px 22px; }
+}

@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotary APP - Powered by Bora</title>
+<meta name="theme-color" content="#17458f">
+<meta name="description" content="Rotary APP, powered by Bora — the member portal for the Rotary Club of Nairobi-Lang'ata: meeting check-in, attendance, dues and payments, points, crews, committees, polls and the club dashboard.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32.png">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/products.css?v=4">
+<link rel="stylesheet" href="assets/css/rotary.css?v=2">
+<link rel="stylesheet" href="assets/css/stk.css?v=3">
+<link rel="stylesheet" href="assets/css/altpay.css?v=2">
+</head>
+<body class="prod-body rotary-body">
+
+<header class="prod-top">
+  <div class="prod-top-inner">
+    <a class="brand" href="index.html" aria-label="Bora home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M7.5 12.5a9 9 0 0 1 14.2-4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24.5 19.5a9 9 0 0 1-14.2 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M21.7 4.6v4h-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10.3 27.4v-4h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-word">Bora</span>
+    </a>
+    <nav class="prod-nav" aria-label="Products">
+      <a href="about.html">About</a>
+      <a href="wallet.html">Wallet</a>
+      <a href="loyalty.html">Rewards</a>
+      <a href="savings.html">Save</a>
+      <a href="church.html">Give</a>
+      <a href="boralaw.html">Law</a>
+      <a href="boralawerp.html">Law ERP</a>
+      <a href="rotary.html" class="on" aria-current="page">Rotary</a>
+      <a href="borapay.html">Pay</a>
+      <a href="cards.html">Cards</a>
+      <a href="apps.html">Apps</a>
+    </nav>
+    <div class="prod-top-actions">
+      <a class="btn btn-line btn-sm" href="index.html">Back to site</a>
+      <a class="btn btn-solid btn-sm" href="rotary-login.html"><span data-icon="users" data-size="13"></span> <span class="btn-label">Sign in</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="rot-shell">
+
+  <div class="rot-scrim" id="rotScrim"></div>
+
+  <aside class="rot-side" id="rotSide" aria-label="Rotary APP navigation">
+    <div class="rot-side-brand">
+      <img src="assets/img/rotary-logo.png" alt="Rotary Club of Nairobi-Lang'ata">
+      <div class="rot-side-name"><b>Rotary APP</b> - Powered by Bora</div>
+    </div>
+
+    <nav class="rot-nav" id="rotNav">
+      <div class="rot-nav-group">
+        <div class="rot-nav-label">My Rotary</div>
+        <button class="rot-nav-item on" data-view="dashboard" data-title="My dashboard"><span data-icon="home" data-size="16"></span> My dashboard</button>
+        <button class="rot-nav-item" data-view="checkin" data-title="Meeting check-in"><span data-icon="qr" data-size="16"></span> Meeting check-in</button>
+        <button class="rot-nav-item" data-view="polls" data-title="Polls"><span data-icon="check-circle" data-size="16"></span> Polls <span class="rot-nav-badge" data-poll-badge>2</span></button>
+        <button class="rot-nav-item" data-view="attendance" data-title="My attendance"><span data-icon="calendar" data-size="16"></span> My attendance</button>
+        <button class="rot-nav-item" data-view="makeups" data-title="My makeups"><span data-icon="globe" data-size="16"></span> My makeups</button>
+        <button class="rot-nav-item" data-view="dues" data-title="Dues & payments"><span data-icon="wallet" data-size="16"></span> Dues &amp; payments</button>
+        <button class="rot-nav-item" data-view="points" data-title="My points"><span data-icon="target" data-size="16"></span> My points</button>
+        <button class="rot-nav-item" data-view="crew" data-title="My crew"><span data-icon="users" data-size="16"></span> My crew</button>
+        <button class="rot-nav-item" data-view="committee" data-title="My committee"><span data-icon="briefcase" data-size="16"></span> My committee</button>
+        <button class="rot-nav-item" data-view="officials" data-title="Club officials"><span data-icon="shield" data-size="16"></span> Club officials</button>
+      </div>
+
+      <div class="rot-nav-sep"></div>
+      <div class="rot-nav-group">
+        <div class="rot-nav-label">Leadership</div>
+        <button class="rot-nav-item" data-view="leadcrew" data-title="My crew's performance"><span data-icon="chart" data-size="16"></span> My crew's performance</button>
+        <button class="rot-nav-item" data-view="leadcommittee" data-title="My committee's activity"><span data-icon="check-circle" data-size="16"></span> My committee's activity</button>
+      </div>
+
+      <div class="rot-nav-sep"></div>
+      <div class="rot-nav-group">
+        <div class="rot-nav-label">Club staff</div>
+        <button class="rot-nav-item" data-view="admin" data-title="Admin overview"><span data-icon="grid" data-size="16"></span> Admin overview</button>
+        <button class="rot-nav-item" data-view="members" data-title="Members"><span data-icon="users" data-size="16"></span> Members</button>
+        <button class="rot-nav-item" data-view="treasury" data-title="Treasury"><span data-icon="bank" data-size="16"></span> Treasury</button>
+      </div>
+    </nav>
+
+    <div class="rot-side-user">
+      <div class="who">
+        <span class="av" style="width:34px;height:34px;border-radius:50%;background:#eef3fb;color:#17458f;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;">FM</span>
+        <div class="who-txt">
+          <div class="who-name">Francis Mwangi</div>
+          <div class="who-role">Member · Crew lead</div>
+          <div class="who-mail">f.mwangi@example.ke</div>
+        </div>
+      </div>
+      <button class="rot-signout" id="rotSignout"><span data-icon="log-out" data-size="14"></span> Sign out (demo)</button>
+    </div>
+  </aside>
+
+  <div class="rot-main">
+    <header class="rot-topbar">
+      <button class="rot-burger" id="rotBurger" aria-label="Open menu"><span data-icon="menu" data-size="18"></span></button>
+      <div class="rot-title-wrap">
+        <h1 class="rot-title" id="rotTitle">My dashboard</h1>
+        <div class="rot-subtitle"><b>Rotary APP</b> - Powered by Bora · RCL member portal</div>
+      </div>
+      <div class="rot-topbar-right">
+        <select class="rot-year" id="rotYear" aria-label="Rotary year">
+          <option value="2026">2026–27</option>
+          <option value="2025">2025–26</option>
+        </select>
+        <span class="rot-roletag" id="rotRoleTag">Member · Crew lead</span>
+      </div>
+    </header>
+
+    <div class="rot-views">
+
+      <!-- ============ My dashboard ============ -->
+      <section class="rot-view" data-view="dashboard">
+        <div class="rot-greet">
+          <h2>Hello, <span id="rotGreetName">Francis</span></h2>
+          <p id="rotDashPeriod">2026–27 · Kili Crew · Service Above Self</p>
+        </div>
+
+        <div class="rot-stack">
+          <!-- check-in banner -->
+          <div class="rot-alert blue" id="rotCheckinBanner">
+            <div class="rot-alert-main">
+              <div class="rot-alert-ic" id="rotCheckinIc"><span data-icon="qr" data-size="20"></span></div>
+              <div>
+                <div class="rot-alert-title" id="rotCheckinTitle">Check-in is open: Weekly fellowship</div>
+                <div class="rot-alert-sub" id="rotCheckinSub">Thursday, 19 Nov at 7:00 PM · Royal Nairobi Golf Club. At the meeting? Tap to check in.</div>
+              </div>
+            </div>
+            <button class="btn btn-solid" id="rotCheckinBtn"><span data-icon="check" data-size="15"></span> Check in now</button>
+          </div>
+
+          <!-- poll banner -->
+          <div class="rot-alert rot-alert-gold" id="rotPollBanner">
+            <div class="rot-alert-main">
+              <div class="rot-alert-ic"><span data-icon="check-circle" data-size="20"></span></div>
+              <div>
+                <div class="rot-alert-title">Poll open: Project of the year</div>
+                <div class="rot-alert-sub">Your vote is waiting. Closes Sat, 22 Nov at 6:00 PM.</div>
+              </div>
+            </div>
+            <button class="btn btn-solid" data-view="polls">Vote now</button>
+          </div>
+
+          <!-- quick actions -->
+          <div class="rot-quick">
+            <div class="rot-action">
+              <h3><span data-icon="qr" data-size="15"></span> Meeting check-in</h3>
+              <p id="rotQuickCheckin">No meeting is open. Next: Weekly fellowship, Thu 26 Nov at 7:00 PM. Check-in opens 5:00 PM.</p>
+              <button class="btn btn-line btn-sm" data-view="checkin">Open check-in</button>
+            </div>
+            <div class="rot-action">
+              <h3><span data-icon="globe" data-size="15"></span> Makeups</h3>
+              <p>Visited another club, or went to a committee, crew, project or district event? Record it.</p>
+              <button class="btn btn-line btn-sm" data-view="makeups">Add a makeup</button>
+            </div>
+            <div class="rot-action">
+              <h3><span data-icon="gift" data-size="15"></span> Foundation / Happy giving</h3>
+              <p>Gave by cash or directly to TRF? Record it — every US$100 earns 5 points.</p>
+              <button class="btn btn-line btn-sm" id="rotGivingBtn">Record giving</button>
+            </div>
+          </div>
+
+          <!-- money strip -->
+          <div class="rot-money">
+            <div>
+              <div class="m-label">SAA to pay now</div>
+              <div class="m-val due" id="rotMoneySaa">KES 200</div>
+            </div>
+            <div>
+              <div class="m-label">Dues, 1st half (by 30 Nov)</div>
+              <div class="m-val due" id="rotMoneyDues">KES 13,000</div>
+            </div>
+            <div>
+              <div class="m-label">Foundation giving</div>
+              <div class="m-val" id="rotMoneyFoundation">KES 3,900</div>
+            </div>
+            <div class="m-cta"><button class="btn btn-line btn-sm" data-view="dues">Dues &amp; payments <span data-icon="arrow-right" data-size="13"></span></button></div>
+          </div>
+
+          <!-- missed meetings -->
+          <div class="rot-alert amber" id="rotMissed">
+            <div class="rot-alert-main">
+              <div class="rot-alert-ic"><span data-icon="alert" data-size="20"></span></div>
+              <div>
+                <div class="rot-alert-title">You missed 2 meetings</div>
+                <div class="rot-alert-sub">Weekly fellowship (6 Nov) and Joint assembly (13 Nov). Anything Rotary you attended within 7 days can cover it as a makeup.</div>
+              </div>
+            </div>
+            <button class="btn btn-solid btn-sm" data-view="makeups">Add a makeup</button>
+          </div>
+
+          <!-- points + attendance -->
+          <div class="rot-grid2">
+            <div class="rot-card">
+              <div class="rot-card-h"><span data-icon="target" data-size="16"></span> My points · <span id="rotPtsPeriod">2026–27</span> <span class="rot-card-note" id="rotPtsPct">65%</span></div>
+              <div class="rot-card-body">
+                <div class="rot-big-num" id="rotPtsTotal">94 <small>/ 144 target</small></div>
+                <div class="rot-bar" style="margin-top:12px"><i id="rotPtsBar" style="width:65%"></i></div>
+                <ul class="rot-lines" id="rotPtsLines"></ul>
+                <button class="btn btn-ghost btn-sm" data-view="points" style="margin-top:10px;padding-left:0">See all points and how to earn more <span data-icon="arrow-right" data-size="13"></span></button>
+              </div>
+            </div>
+
+            <div class="rot-card">
+              <div class="rot-card-h"><span data-icon="calendar" data-size="16"></span> My attendance · <span id="rotAttPeriod">2026–27</span></div>
+              <div class="rot-card-body">
+                <div class="rot-att3">
+                  <div class="a-box"><div class="a-val" id="rotAttPctWith">72%</div><div class="a-lbl">with makeups</div></div>
+                  <div class="a-box"><div class="a-val" id="rotAttPctWithout">58%</div><div class="a-lbl">without makeups</div></div>
+                  <div class="a-box"><div class="a-val" id="rotAttMonth">Nov</div><div class="a-lbl">this month</div></div>
+                </div>
+                <p class="rot-mini" style="margin-top:12px" id="rotAttSummary">Attended <b>13</b> of 18 meetings, plus <b>3</b> makeups used. Target 60%.</p>
+                <div class="rot-dots" id="rotDots"></div>
+                <div class="rot-legend">
+                  <span><i style="background:#0a7d33"></i> Attended</span>
+                  <span><i style="background:#0067c8"></i> Makeup</span>
+                  <span><i style="background:#e05252"></i> Missed</span>
+                  <span><i style="background:#c3ccd8"></i> On leave</span>
+                </div>
+                <div class="rot-miles">
+                  <div class="rot-mile met"><div class="mm-l">Physical meetings</div><div class="mm-v">9 / 10 <span data-icon="check-circle" data-size="13" style="color:#0a7d33"></span></div></div>
+                  <div class="rot-mile"><div class="mm-l">Club assembly / AGM</div><div class="mm-v">2 / 4</div></div>
+                </div>
+                <button class="btn btn-ghost btn-sm" data-view="attendance" style="margin-top:12px;padding-left:0">Full attendance history <span data-icon="arrow-right" data-size="13"></span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Meeting check-in ============ -->
+      <section class="rot-view" data-view="checkin" hidden>
+        <div class="rot-grid2">
+          <div class="rot-card">
+            <div class="rot-card-h"><span data-icon="qr" data-size="16"></span> Check-in</div>
+            <div class="rot-card-body">
+              <div class="rot-alert blue" style="align-items:flex-start">
+                <div class="rot-alert-main">
+                  <div class="rot-alert-ic"><span data-icon="check-circle" data-size="20"></span></div>
+                  <div>
+                    <div class="rot-alert-title" id="rotCheckinMeeting">Weekly fellowship</div>
+                    <div class="rot-alert-sub" id="rotCheckinDetails">Thursday, 19 Nov · 7:00 PM – 8:30 PM · Royal Nairobi Golf Club</div>
+                  </div>
+                </div>
+              </div>
+              <ol class="rot-mini" style="margin:14px 0 0 16px;line-height:1.9">
+                <li>Scan the club QR with the Rotary APP at the door, or tap below.</li>
+                <li>Check-in counts towards your attendance.</li>
+                <li>SAA (KES 100 per fellowship) is paid separately — pay by M-Pesa from Dues &amp; payments.</li>
+              </ol>
+              <div class="row gap-8" style="margin-top:16px;flex-wrap:wrap">
+                <button class="btn btn-solid" id="rotCheckinAction"><span data-icon="check" data-size="15"></span> Check in now</button>
+                <button class="btn btn-line" id="rotSaaPay"><span data-icon="smartphone" data-size="14"></span> Pay SAA · KES 100</button>
+              </div>
+              <div class="note" style="margin-top:14px"><span data-icon="info" data-size="12"></span><span id="rotCheckinStatus">No check-in recorded yet for the open meeting.</span></div>
+            </div>
+          </div>
+          <div class="rot-card">
+            <div class="rot-card-h"><span data-icon="scan" data-size="16"></span> Club QR</div>
+            <div class="rot-card-body" style="display:flex;flex-direction:column;align-items:center;gap:12px">
+              <div id="rotCheckinQr" style="background:#fff;padding:12px;border:1px solid var(--rot-line);border-radius:12px"></div>
+              <p class="rot-mini" style="text-align:center;max-width:260px">Members scan this at the venue to open check-in. Guests use the guest form, no account needed.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Polls ============ -->
+      <section class="rot-view" data-view="polls" hidden>
+        <div class="rot-card">
+          <div class="rot-card-h"><span data-icon="check-circle" data-size="16"></span> Open polls <span class="rot-card-note">One member, one vote</span></div>
+          <div class="rot-card-body"><div class="rot-gap-12" id="rotPollList"></div></div>
+        </div>
+      </section>
+
+      <!-- ============ My attendance ============ -->
+      <section class="rot-view" data-view="attendance" hidden>
+        <div class="rot-card" style="margin-bottom:16px">
+          <div class="rot-card-body" style="display:flex;flex-wrap:wrap;gap:22px;align-items:center">
+            <div><div class="m-label" style="font-size:11px;color:var(--rot-slate)">This Rotary year · target 60%</div>
+              <div style="font-size:24px;font-weight:700;color:#17458f;margin-top:4px" id="rotAttHeadline">72% with makeups</div></div>
+            <div class="rot-att3" style="flex:1;min-width:240px">
+              <div class="a-box"><div class="a-val" id="rotAttAttended">13</div><div class="a-lbl">attended</div></div>
+              <div class="a-box"><div class="a-val" id="rotAttEligible">18</div><div class="a-lbl">eligible</div></div>
+              <div class="a-box"><div class="a-val" id="rotAttMakeups">3</div><div class="a-lbl">makeups used</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="rot-card">
+          <div class="rot-card-h"><span data-icon="calendar" data-size="16"></span> Meeting history</div>
+          <div class="rot-card-body" style="padding-top:6px">
+            <div class="rot-table-wrap">
+              <table class="rot-table">
+                <thead><tr><th>Date</th><th>Meeting</th><th>Type</th><th>Status</th></tr></thead>
+                <tbody id="rotAttTable"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ My makeups ============ -->
+      <section class="rot-view" data-view="makeups" hidden>
+        <div class="rot-grid2">
+          <div class="rot-card">
+            <div class="rot-card-h"><span data-icon="globe" data-size="16"></span> Record a makeup</div>
+            <div class="rot-card-body">
+              <div class="rot-gap-12">
+                <div class="field"><label class="label" for="makeupType">Type</label>
+                  <select class="select" id="makeupType">
+                    <option value="Club visit">Visited another Rotary club</option>
+                    <option value="Committee">Committee meeting</option>
+                    <option value="Crew">Crew activity</option>
+                    <option value="Project">Project / service activity</option>
+                    <option value="District">District or DCA event</option>
+                  </select></div>
+                <div class="field"><label class="label" for="makeupClub">Club / venue</label>
+                  <input class="input" id="makeupClub" value="Rotary Club of Karen"></div>
+                <div class="field"><label class="label" for="makeupDate">Date attended</label>
+                  <input class="input" id="makeupDate" type="date" value="2026-11-13"></div>
+                <div class="field"><label class="label" for="makeupNotes">Notes (optional)</label>
+                  <input class="input" id="makeupNotes" placeholder="e.g. Covered the 6 Nov fellowship"></div>
+                <button class="btn btn-solid" id="makeupAdd"><span data-icon="plus" data-size="15"></span> Add makeup</button>
+                <div class="note"><span data-icon="info" data-size="12"></span><span>A makeup covers a missed meeting within ±7 days. Activity makeups earn their points once approved.</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="rot-card">
+            <div class="rot-card-h"><span data-icon="list" data-size="16"></span> My makeups</div>
+            <div class="rot-card-body"><div class="rot-gap-12" id="rotMakeupList"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Dues & payments ============ -->
+      <section class="rot-view" data-view="dues" hidden>
+        <div class="rot-grid2">
+          <div class="rot-card">
+            <div class="rot-card-h"><span data-icon="wallet" data-size="16"></span> Pay dues &amp; SAA</div>
+            <div class="rot-card-body">
+              <div id="rotPayForm">
+                <div class="rot-gap-12">
+                  <div class="field"><label class="label" for="payPurpose">Purpose</label>
+                    <select class="select" id="payPurpose">
+                      <option value="dues" data-amount="13000">Dues — 1st half (by 30 Nov)</option>
+                      <option value="saa" data-amount="100">SAA — this week's fellowship</option>
+                      <option value="foundation" data-amount="5000">Foundation / Happy giving</option>
+                    </select></div>
+                  <div class="field"><label class="label" for="payAmount">Amount (KES)</label>
+                    <input class="input" id="payAmount" inputmode="numeric" value="13,000"></div>
+                  <div>
+                    <label class="label">Method</label>
+                    <div class="method-row" style="margin-top:6px">
+                      <button class="method on" data-method="M-Pesa"><span data-icon="smartphone" data-size="13"></span> M-Pesa</button>
+                      <button class="method" data-method="Airtel"><span data-icon="smartphone" data-size="13"></span> Airtel</button>
+                      <button class="method" data-method="Card"><span data-icon="credit-card" data-size="13"></span> Card</button>
+                      <button class="method" data-method="Bank"><span data-icon="bank" data-size="13"></span> Bank</button>
+                    </div>
+                  </div>
+                  <div class="form-grid">
+                    <div class="field"><label class="label" for="payName">Member name</label><input class="input" id="payName" value="Francis Mwangi"></div>
+                    <div class="field"><label class="label" for="payPhone">Phone</label><input class="input" id="payPhone" value="0712 884 102" inputmode="tel"></div>
+                  </div>
+                  <div class="rot-money" style="grid-template-columns:1fr;padding:14px 16px">
+                    <div style="display:flex;justify-content:space-between;align-items:center">
+                      <span class="m-label">You are paying</span>
+                      <b style="font-size:19px;color:#17458f" id="payTotal">KES 13,000</b>
+                    </div>
+                  </div>
+                  <button class="btn btn-solid btn-block btn-lg" id="rotPayBtn"><span data-icon="wallet" data-size="15"></span> Pay <span id="payBtnAmt">KES 13,000</span></button>
+                  <div class="note"><span data-icon="info" data-size="12"></span><span>Demo payment: no money moves. M-Pesa and Airtel open the STK PIN keypad; Card and Bank open the secure checkout. Any 4 digits approve.</span></div>
+                </div>
+              </div>
+
+              <div id="rotPayReceipt" hidden>
+                <div class="rot-rcpt">
+                  <div class="r-head">
+                    <img src="assets/img/rotary-logo.png" alt="Rotary Club of Nairobi-Lang'ata">
+                    <span class="rot-tag green" style="margin-left:auto">Paid</span>
+                  </div>
+                  <div class="rot-mini" style="margin-top:10px">Payment receipt</div>
+                  <div class="r-amt"><small>KES</small><span id="rcAmt">13,000</span></div>
+                  <div id="rcRows"></div>
+                  <div class="r-seal">DEMO RECEIPT · NO MONEY MOVED · KEPT ON THIS DEVICE</div>
+                </div>
+                <div class="row gap-8" style="margin-top:14px;flex-wrap:wrap">
+                  <button class="btn btn-solid" id="rcDownload"><span data-icon="download" data-size="14"></span> Download receipt</button>
+                  <button class="btn btn-line" id="rcAgain">Pay again</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rot-card">
+            <div class="rot-card-h"><span data-icon="receipt" data-size="16"></span> Recent payments</div>
+            <div class="rot-card-body" style="padding-top:6px"><div class="rot-gap-12" id="rotPayRecent"></div></div>
+            <div class="rot-card-body" style="padding-top:0">
+              <div class="note"><span data-icon="bank" data-size="12"></span><span>Dues reconcile to the Stanbic Members' Dues account <b>0100002374123</b>. SAA and foundation giving post to the club account.</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ My points ============ -->
+      <section class="rot-view" data-view="points" hidden>
+        <div class="rot-card" style="margin-bottom:16px">
+          <div class="rot-card-body">
+            <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:10px">
+              <div>
+                <div class="rot-mini">Points this Rotary year</div>
+                <div class="rot-big-num" id="rotPointsBig">94 <small>/ 144 target</small></div>
+              </div>
+              <span class="rot-tag gold" id="rotPointsTag">65% of target</span>
+            </div>
+            <div class="rot-bar" style="margin-top:14px"><i id="rotPointsBar" style="width:65%"></i></div>
+          </div>
+        </div>
+        <div class="rot-grid2">
+          <div class="rot-card">
+            <div class="rot-card-h"><span data-icon="target" data-size="16"></span> Where my points came from</div>
+            <div class="rot-card-body" style="padding-top:6px">
+              <div class="rot-table-wrap"><table class="rot-table">
+                <thead><tr><th>Category</th><th class="num">Units</th><th class="num">Points</th></tr></thead>
+                <tbody id="rotPointsTable"></tbody>
+              </table></div>
+            </div>
+          </div>
+          <div class="rot-card">
+            <div class="rot-card-h"><span data-icon="sparkles" data-size="16"></span> How to earn more</div>
+            <div class="rot-card-body"><ul class="rot-lines" id="rotEarn"></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ My crew ============ -->
+      <section class="rot-view" data-view="crew" hidden>
+        <div class="rot-grid2" style="margin-bottom:16px">
+          <div class="rot-card"><div class="rot-card-body">
+            <div class="rot-mini">My crew</div>
+            <div style="font-size:20px;font-weight:700;color:#17458f;margin-top:4px" id="rotCrewName">Kili Crew</div>
+            <div class="rot-mini" style="margin-top:4px">Captain: <b id="rotCrewCaptain">Grace Wanjiku</b> · 11 members</div>
+          </div></div>
+          <div class="rot-card"><div class="rot-card-body">
+            <div class="rot-mini">Crew standing</div>
+            <div style="font-size:20px;font-weight:700;color:#b5740a;margin-top:4px" id="rotCrewRank">2nd of 5 crews</div>
+            <div class="rot-mini" style="margin-top:4px">Points this year: <b id="rotCrewPoints">4,120</b></div>
+          </div></div>
+        </div>
+        <div class="rot-card">
+          <div class="rot-card-h"><span data-icon="users" data-size="16"></span> Crew members</div>
+          <div class="rot-card-body" style="padding-top:6px"><div class="rot-table-wrap"><table class="rot-table">
+            <thead><tr><th>Member</th><th>Role</th><th class="num">Points</th><th class="num">Attendance</th></tr></thead>
+            <tbody id="rotCrewRows"></tbody>
+          </table></div></div>
+        </div>
+      </section>
+
+      <!-- ============ My committee ============ -->
+      <section class="rot-view" data-view="committee" hidden>
+        <div class="rot-grid2">
+          <div class="rot-card"><div class="rot-card-body">
+            <div class="rot-mini">My committee</div>
+            <div style="font-size:20px;font-weight:700;color:#17458f;margin-top:4px" id="rotCommitteeName">Community Service</div>
+            <div class="rot-mini" style="margin-top:4px">Director: <b id="rotCommitteeDirector">Peter Otieno</b> · 7 members</div>
+            <p class="rot-mini" style="margin-top:12px">Oversees the club's service projects: water, education and health. Committee meetings earn a makeup within 7 days of a missed fellowship.</p>
+          </div></div>
+          <div class="rot-card">
+            <div class="rot-card-h"><span data-icon="check-circle" data-size="16"></span> Recent activity</div>
+            <div class="rot-card-body"><ul class="rot-feed" id="rotCommitteeActivity"></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Club officials ============ -->
+      <section class="rot-view" data-view="officials" hidden>
+        <div class="rot-card">
+          <div class="rot-card-h"><span data-icon="shield" data-size="16"></span> Club officials · 2026–27</div>
+          <div class="rot-card-body" style="padding-top:6px"><div class="rot-table-wrap"><table class="rot-table">
+            <thead><tr><th>Role</th><th>Officer</th><th>Contact</th></tr></thead>
+            <tbody id="rotOfficials"></tbody>
+          </table></div></div>
+        </div>
+      </section>
+
+      <!-- ============ Admin overview ============ -->
+      <section class="rot-view" data-view="admin" hidden>
+        <div class="rot-stack">
+          <div class="rot-banner blue">
+            <h3><span data-icon="globe" data-size="18"></span> Rotary Club of Nairobi-Lang'ata</h3>
+            <div class="bb-sub">Club information · District 9212 · Kenya</div>
+            <div class="bb-grid">
+              <div><div class="bb-k">Founded</div><div class="bb-v">14 May 2002</div></div>
+              <div><div class="bb-k">Rotary ID</div><div class="bb-v">58425</div></div>
+              <div><div class="bb-k">Active members</div><div class="bb-v" id="rotAdminActive">38</div></div>
+              <div><div class="bb-k">Time zone</div><div class="bb-v">Africa/Nairobi</div></div>
+              <div><div class="bb-k">Website</div><div class="bb-v">rotarycluboflangata.org</div></div>
+              <div><div class="bb-k">Motto</div><div class="bb-v">Service Above Self</div></div>
+            </div>
+          </div>
+          <div class="rot-banner gold">
+            <h3><span data-icon="clock" data-size="18"></span> Fellowship details</h3>
+            <div class="bb-sub">Meeting schedule &amp; information</div>
+            <div class="bb-grid">
+              <div><div class="bb-k">Venue</div><div class="bb-v">Royal Nairobi Golf Club</div></div>
+              <div><div class="bb-k">Day</div><div class="bb-v">Every Thursday</div></div>
+              <div><div class="bb-k">Time</div><div class="bb-v">7:00 – 8:30 PM</div></div>
+              <div><div class="bb-k">SAA</div><div class="bb-v">KES 100 per fellowship</div></div>
+            </div>
+          </div>
+
+          <div class="rot-kpis" id="rotAdminKpis"></div>
+
+          <div class="rot-grid2">
+            <div class="rot-card">
+              <div class="rot-card-h"><span data-icon="activity" data-size="16"></span> Recent activity</div>
+              <div class="rot-card-body"><ul class="rot-feed" id="rotAdminActivity"></ul></div>
+            </div>
+            <div class="rot-card">
+              <div class="rot-card-h"><span data-icon="calendar" data-size="16"></span> Upcoming meetings</div>
+              <div class="rot-card-body"><ul class="rot-feed" id="rotAdminUpcoming"></ul></div>
+            </div>
+          </div>
+
+          <div class="rot-card">
+            <div class="rot-card-h"><span data-icon="alert" data-size="16"></span> Pending tasks</div>
+            <div class="rot-card-body" style="padding-top:6px"><div class="rot-table-wrap"><table class="rot-table">
+              <thead><tr><th>Task</th><th class="num">Count</th><th>Priority</th></tr></thead>
+              <tbody id="rotAdminTasks"></tbody>
+            </table></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Members ============ -->
+      <section class="rot-view" data-view="members" hidden>
+        <div class="rot-kpis" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:16px" id="rotMembersKpis"></div>
+        <div class="rot-card">
+          <div class="rot-card-h"><span data-icon="users" data-size="16"></span> Members <span class="rot-card-note" id="rotMembersCount">38 active</span></div>
+          <div class="rot-card-body" style="padding-top:6px"><div class="rot-table-wrap"><table class="rot-table">
+            <thead><tr><th>Member</th><th>Crew</th><th>Classification</th><th>Status</th><th class="num">Points</th></tr></thead>
+            <tbody id="rotMembersTable"></tbody>
+          </table></div></div>
+        </div>
+      </section>
+
+      <!-- ============ Treasury ============ -->
+      <section class="rot-view" data-view="treasury" hidden>
+        <div class="rot-kpis" id="rotTreasuryKpis" style="margin-bottom:16px"></div>
+        <div class="rot-card">
+          <div class="rot-card-h"><span data-icon="bank" data-size="16"></span> Recent settlements <span class="rot-card-note">Stanbic Members' Dues · 0100002374123</span></div>
+          <div class="rot-card-body" style="padding-top:6px"><div class="rot-table-wrap"><table class="rot-table">
+            <thead><tr><th>Date</th><th>Member</th><th>Purpose</th><th>Method</th><th class="num">Amount</th></tr></thead>
+            <tbody id="rotTreasuryTable"></tbody>
+          </table></div></div>
+          <div class="rot-card-body" style="padding-top:0">
+            <div class="note"><span data-icon="info" data-size="12"></span><span>Opening position imported from the Main Workbook to the cut-over date 31 Oct 2026. Payments on or before it are shown but not counted twice.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Leadership: crew performance ============ -->
+      <section class="rot-view" data-view="leadcrew" hidden>
+        <div class="rot-card">
+          <div class="rot-card-h"><span data-icon="chart" data-size="16"></span> My crew's performance · <span id="rotLeadCrewName">Kili Crew</span></div>
+          <div class="rot-card-body">
+            <p class="rot-mini" style="margin-bottom:14px">Attendance and points across the crew this Rotary year. Use it to spot who needs a nudge before the AGM.</p>
+            <div class="rot-gap-12" id="rotLeadCrewRows"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Leadership: committee activity ============ -->
+      <section class="rot-view" data-view="leadcommittee" hidden>
+        <div class="rot-card">
+          <div class="rot-card-h"><span data-icon="check-circle" data-size="16"></span> My committee's activity · <span id="rotLeadCommitteeName">Community Service</span></div>
+          <div class="rot-card-body"><ul class="rot-feed" id="rotLeadCommitteeList"></ul></div>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="rot-foot" style="max-width:none;margin-top:26px;padding:14px 0 0;border-top:1px solid var(--rot-line);color:var(--rot-slate);font-size:11px;line-height:1.6">
+      Demonstration of <b>Rotary APP - Powered by Bora</b>. Rotary APP is a Bora product demo and is
+      not affiliated with, endorsed by or acting for Rotary International or the Rotary Club of Nairobi-Lang'ata.
+      Names, figures, dues and points are illustrative; no payment is processed and no money moves. Check-in,
+      receipts and balances live on this device only.
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/zs-icons.js?v=2"></script>
+<script src="assets/js/zs-core.js"></script>
+<script src="assets/js/zs-stk.js?v=4"></script>
+<script src="assets/js/zs-alt.js?v=3"></script>
+<script src="assets/js/rotary.js?v=1"></script>
+</body>
+</html>

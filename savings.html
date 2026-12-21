@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Save · Bora</title>
+<meta name="theme-color" content="#04140f">
+<meta name="description" content="Bora Save — small amounts kept serious. Money market, fixed deposit and goal savings, with client funds held by Tradium Asset Managers, licensed by the Capital Markets Authority.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32.png">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/products.css?v=4">
+<link rel="stylesheet" href="assets/css/stk.css?v=3">
+<link rel="stylesheet" href="assets/css/altpay.css?v=2">
+</head>
+<body class="prod-body">
+
+<header class="prod-top">
+  <div class="prod-top-inner">
+    <a class="brand" href="index.html" aria-label="Bora home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M7.5 12.5a9 9 0 0 1 14.2-4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24.5 19.5a9 9 0 0 1-14.2 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M21.7 4.6v4h-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10.3 27.4v-4h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-word">Bora</span>
+    </a>
+    <nav class="prod-nav" aria-label="Products">
+      <a href="about.html">About</a>
+      <a href="wallet.html">Wallet</a>
+      <a href="loyalty.html">Rewards</a>
+      <a href="savings.html" class="on" aria-current="page">Save</a>
+      <a href="church.html">Give</a>
+      <a href="boralaw.html">Law</a>
+      <a href="boralawerp.html">Law ERP</a>
+      <a href="rotary.html">Rotary</a>
+      <a href="borapay.html">Pay</a>
+      <a href="cards.html">Cards</a>
+      <a href="apps.html">Apps</a>
+    </nav>
+    <div class="prod-top-actions">
+      <a class="btn btn-line btn-sm" href="index.html">Back to site</a>
+      <a class="btn btn-solid btn-sm" href="save-login.html"><span data-icon="coins" data-size="13"></span> <span class="btn-label">Sign in</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="prod-main">
+
+  <section class="prod-hero">
+    <div>
+      <div class="eyebrow">Bora Save · Custody by Tradium</div>
+      <h1 class="prod-title serif">Small amounts,<br>kept <em>serious.</em></h1>
+      <p class="prod-lede">
+        Set money aside from the wallet in a few taps. Client funds are held by
+        Tradium Asset Managers, licensed and regulated by the Capital Markets
+        Authority, Kenya — so saving is a product, not a promise written in a
+        WhatsApp group.
+      </p>
+      <div class="prod-chips">
+        <span class="prod-chip"><span data-icon="coins" data-size="12"></span> From KES 100</span>
+        <span class="prod-chip"><span data-icon="clock" data-size="12"></span> Withdraw T+1</span>
+        <span class="prod-chip"><span data-icon="shield" data-size="12"></span> CMA-regulated custodian</span>
+      </div>
+      <div class="hero-cta" style="margin-top:24px">
+        <button class="btn btn-solid" id="addBtn"><span data-icon="plus" data-size="15"></span> Add money</button>
+        <a class="btn btn-line" href="#products">See products <span data-icon="arrow-right" data-size="14"></span></a>
+      </div>
+    </div>
+
+    <div class="portfolio" id="portfolioCard">
+      <div class="pf-label">Portfolio value</div>
+      <div class="pf-value"><small>KES</small><span id="pfValue">184,500</span></div>
+      <div class="pf-delta"><span data-icon="trending-up" data-size="12"></span> +<span id="pfGrowth">9,240</span> <span>illustrative, this year</span></div>
+      <div class="pf-split">
+        <div><span>Money market</span><b id="pfMmf">96,300</b></div>
+        <div><span>Fixed deposit</span><b id="pfFd">50,000</b></div>
+        <div><span>Goal saver</span><b id="pfGoal">38,200</b></div>
+      </div>
+      <div class="pf-lock">
+        <span data-icon="lock" data-size="12"></span>
+        <span>Client funds held by <b>Tradium Asset Managers</b>, licensed by the CMA of Kenya.</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="pstats">
+    <div class="pstat"><span class="pstat-label">Total saved</span><span class="pstat-val em" id="stTotal">184,500</span><span class="pstat-foot">across three products</span></div>
+    <div class="pstat"><span class="pstat-label">This month</span><span class="pstat-val" id="stMonth">+12,000</span><span class="pstat-foot">top-ups from wallet, mobile money &amp; cards</span></div>
+    <div class="pstat"><span class="pstat-label">Illustrative growth</span><span class="pstat-val sand" id="stGrowth">+9,240</span><span class="pstat-foot">not a forecast or a promise</span></div>
+    <div class="pstat"><span class="pstat-label">Ready to withdraw</span><span class="pstat-val" id="stAvail">96,300</span><span class="pstat-foot">from money market · T+1</span></div>
+  </div>
+
+  <section class="prod-sec" id="products">
+    <div class="prod-sec-head">
+      <div>
+        <div class="eyebrow">Three time horizons</div>
+        <h2 class="serif">Pick the wrapper,<br>keep the habit.</h2>
+        <p>Same custodian, same statement. Choose daily access, a fixed term, or a
+          goal that closes only when you say so.</p>
+      </div>
+      <button class="btn btn-line btn-sm" id="withdrawBtn"><span data-icon="arrow-down" data-size="13"></span> Withdraw</button>
+    </div>
+
+    <div class="prod-grid">
+      <div class="prod-col">
+        <div class="panel">
+          <div class="panel-head">
+            <div><div class="panel-title">Products</div><div class="panel-sub">Illustrative yields, net of a 1.2% management fee</div></div>
+            <span class="chip"><span data-icon="refresh" data-size="11"></span> NAV daily</span>
+          </div>
+          <div class="panel-body">
+            <div class="fund-row">
+              <div class="fund-name"><b>Bora Money Market Fund</b><span>Daily access · Tradium Asset Managers</span></div>
+              <div class="fund-rate">9.4%<small>P.A. ILLUSTRATIVE</small></div>
+              <div class="fund-amt" data-fund-amt="mmf">KES 96,300</div>
+              <button class="btn btn-xs btn-line" data-add="mmf">Add</button>
+            </div>
+            <div class="fund-row">
+              <div class="fund-name"><b>6-month Fixed Deposit</b><span>Matures 12 May 2027 · locked term</span></div>
+              <div class="fund-rate">10.2%<small>P.A. ILLUSTRATIVE</small></div>
+              <div class="fund-amt" data-fund-amt="fd">KES 50,000</div>
+              <button class="btn btn-xs btn-line" data-add="fd">Add</button>
+            </div>
+            <div class="fund-row">
+              <div class="fund-name"><b>Goal Saver</b><span>Targets a date · early exit needs 7 days</span></div>
+              <div class="fund-rate">8.6%<small>P.A. ILLUSTRATIVE</small></div>
+              <div class="fund-amt" data-fund-amt="goal">KES 38,200</div>
+              <button class="btn btn-xs btn-line" data-add="goal">Add</button>
+            </div>
+            <div class="note" style="margin-top:16px">
+              <span data-icon="info" data-size="12"></span>
+              <span>Rates are set by the fund manager and move with the market. They
+                are shown to illustrate the product, not to project a return.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div><div class="panel-title">Goals</div><div class="panel-sub">Earmarks on the same balance</div></div>
+            <span class="badge badge-sand">3 open</span>
+          </div>
+          <div class="panel-body" id="goalList"></div>
+        </div>
+      </div>
+
+      <div class="prod-col">
+        <div class="panel">
+          <div class="panel-head">
+            <div><div class="panel-title">If you keep going</div><div class="panel-sub">KES 5,000 a month at 9.4% p.a.</div></div>
+            <span class="badge">Simulation</span>
+          </div>
+          <div class="panel-body">
+            <div class="chart-box" id="projChart"></div>
+            <div class="op-list" style="margin-top:10px">
+              <div class="op-row"><span>In 12 months</span><b id="projTotal">—</b></div>
+              <div class="op-row"><span>Your contributions</span><b>KES 60,000</b></div>
+              <div class="op-row"><span>Illustrative growth</span><b id="projGain">—</b></div>
+            </div>
+            <p class="small dim" style="margin-top:10px">Compounded monthly, net of fees. Not a forecast.</p>
+          </div>
+        </div>
+
+        <div class="custody">
+          <div class="custody-head">
+            <span class="custody-mark">TA</span>
+            <div><b>Tradium Asset Managers</b><span>Fund manager &amp; custodian · Kenya</span></div>
+          </div>
+          <p>Tradium is licensed and regulated by the <b>Capital Markets Authority
+            (CMA), Kenya</b>. Money you save is held in client accounts, separate
+            from Bora's own funds.</p>
+          <ul class="custody-list">
+            <li><span data-icon="check" data-size="11"></span> Segregated client accounts</li>
+            <li><span data-icon="check" data-size="11"></span> Daily net asset value, monthly statement</li>
+            <li><span data-icon="check" data-size="11"></span> Withdrawals paid back to your wallet</li>
+          </ul>
+          <div class="note" style="margin-top:14px;border-color:rgba(233,218,182,.28)">
+            <span data-icon="alert" data-size="12"></span>
+            <span>Demo only. Bora is an independent concept, not affiliated with
+              Tradium Asset Managers. No licence number is claimed or verified here
+              and no money is invested.</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div><div class="panel-title">Recent movements</div><div class="panel-sub">Savings ledger</div></div>
+            <button class="btn btn-quiet btn-sm" id="statementBtn"><span data-icon="download" data-size="12"></span> Statement</button>
+          </div>
+          <div class="panel-body" id="saveActivity" style="padding-top:6px"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="prod-foot">
+    <span>Bora Save is a demo. Balances, yields and statements are illustrative
+      records on this device; no investment is made and no money moves.</span>
+    <span><a href="loyalty.html">Earn rewards</a> · <a href="church.html">Give to a church</a> · <a href="index.html">Bora</a></span>
+  </div>
+</main>
+
+<div class="modal" id="saveModal" aria-hidden="true">
+  <div class="modal-head">
+    <div>
+      <div class="eyebrow" id="saveEyebrow">Add to savings</div>
+      <h3 id="saveTitle">Add money</h3>
+    </div>
+    <button class="x-btn" data-close aria-label="Close"><span data-icon="x" data-size="14"></span></button>
+  </div>
+  <div class="modal-body">
+    <div class="field">
+      <label class="label" for="saveAmt">Amount (KES)</label>
+      <input class="input" id="saveAmt" inputmode="numeric" placeholder="5,000">
+    </div>
+    <div class="form-grid" style="margin-top:14px">
+      <div class="field">
+        <label class="label" for="saveProduct">Product</label>
+        <select class="select" id="saveProduct">
+          <option value="mmf">Money Market Fund · 9.4%</option>
+          <option value="fd">6-month Fixed Deposit · 10.2%</option>
+          <option value="goal">Goal Saver · 8.6%</option>
+        </select>
+      </div>
+      <div class="field" id="goalField">
+        <label class="label" for="saveGoal">Earmark for</label>
+        <select class="select" id="saveGoal">
+          <option value="">No goal</option>
+          <option value="school">School fees 2027</option>
+          <option value="emergency">Emergency fund</option>
+          <option value="solar">Solar for the home</option>
+        </select>
+      </div>
+    </div>
+    <div class="field" id="sourceField" style="margin-top:14px">
+      <label class="label" for="saveSource">From</label>
+      <select class="select" id="saveSource">
+        <option>Bora Wallet</option>
+        <option>M-Pesa · 0712 ••• 102</option>
+        <option>Airtel Money · 0733 ••• 902</option>
+        <option>Visa / Mastercard</option>
+        <option>PesaPal</option>
+        <option>PayPal</option>
+        <option>Crypto · USDT / BTC</option>
+        <option>Stanbic Bank · 4471</option>
+      </select>
+    </div>
+    <div class="note" style="margin-top:14px" id="saveNote">
+      <span data-icon="lock" data-size="12"></span>
+      <span>Demo entry: no debit is made. Funds would be placed with the fund
+        manager the next business day.</span>
+    </div>
+  </div>
+  <div class="modal-foot">
+    <button class="btn btn-ghost" data-close>Cancel</button>
+    <button class="btn btn-solid" id="saveConfirm">Add money</button>
+  </div>
+</div>
+
+<script src="assets/js/zs-icons.js?v=2"></script>
+<script src="assets/js/zs-core.js"></script>
+<script src="assets/js/zs-stk.js?v=4"></script>
+<script src="assets/js/zs-alt.js?v=3"></script>
+<script src="assets/js/savings.js?v=6"></script>
+</body>
+</html>

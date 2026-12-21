@@ -1,0 +1,211 @@
+/* ============================================================
+   Bora — QR scanner overlay
+   Sits above the wallet layers; dark by design so the camera
+   preview reads well on both the app and the marketing page.
+   ============================================================ */
+
+.scan-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 60;
+  display: none;
+  flex-direction: column;
+  background: #04140f;
+  color: #eaf5ef;
+  font-size: 11px;
+}
+.scan-layer.open { display: flex; animation: scanIn 0.2s var(--ease, ease); }
+.scan-layer.scan-fixed { position: fixed; z-index: 340; }
+.scan-layer :focus-visible { outline: 2px solid #34d399; outline-offset: 2px; }
+
+@keyframes scanIn { from { opacity: 0; } }
+
+/* ---------- head ---------- */
+.scan-head {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 44px 16px 10px;
+}
+.scan-x {
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  color: #cfe8dc;
+}
+.scan-x:hover { background: rgba(255, 255, 255, 0.14); }
+.scan-head-txt { flex: 1; min-width: 0; }
+.scan-head-txt b { display: block; font-size: 14px; font-weight: 600; letter-spacing: -0.01em; }
+.scan-head-txt span { display: block; font-size: 9px; color: rgba(234, 245, 239, 0.52); margin-top: 2px; }
+.scan-badge {
+  font-size: 8px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9de8c4;
+  border: 1px solid rgba(52, 211, 153, 0.32);
+  border-radius: 999px;
+  padding: 3px 7px;
+}
+
+/* ---------- camera stage ---------- */
+.scan-stage {
+  position: relative;
+  flex: 1;
+  min-height: 170px;
+  margin: 6px 16px 0;
+  border-radius: 20px;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(16, 185, 129, 0.16), transparent 62%),
+    repeating-linear-gradient(135deg, rgba(163, 230, 197, 0.05) 0 1px, transparent 1px 12px),
+    #061d16;
+  display: grid;
+  place-items: center;
+}
+.scan-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.3s var(--ease, ease);
+}
+.scan-live .scan-video { opacity: 1; }
+
+.scan-aim {
+  position: relative;
+  width: min(64%, 240px);
+  aspect-ratio: 1 / 1;
+  border-radius: 18px;
+  box-shadow: 0 0 0 999px rgba(4, 20, 15, 0.32);
+  transition: box-shadow 0.3s;
+}
+.scan-live .scan-aim { box-shadow: 0 0 0 999px rgba(4, 20, 15, 0.5); }
+.scan-aim i {
+  position: absolute;
+  width: 26px; height: 26px;
+  border: 2.5px solid #34d399;
+  border-radius: 5px;
+}
+.scan-aim i:nth-child(1) { top: -1px; left: -1px; border-right: 0; border-bottom: 0; border-top-left-radius: 14px; }
+.scan-aim i:nth-child(2) { top: -1px; right: -1px; border-left: 0; border-bottom: 0; border-top-right-radius: 14px; }
+.scan-aim i:nth-child(3) { bottom: -1px; left: -1px; border-right: 0; border-top: 0; border-bottom-left-radius: 14px; }
+.scan-aim i:nth-child(4) { bottom: -1px; right: -1px; border-left: 0; border-top: 0; border-bottom-right-radius: 14px; }
+
+.scan-line {
+  position: absolute;
+  left: 14%; right: 14%;
+  top: 30%;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, rgba(52, 211, 153, 0.95), transparent);
+  opacity: 0;
+  pointer-events: none;
+}
+.scan-live .scan-line { opacity: 1; animation: scanSweep 2.6s ease-in-out infinite; }
+@keyframes scanSweep {
+  0%, 100% { top: 26%; }
+  50% { top: 72%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scan-live .scan-line { animation: none; top: 50%; }
+}
+
+.scan-note {
+  position: absolute;
+  left: 14px; right: 14px; bottom: 12px;
+  z-index: 2;
+  text-align: center;
+  font-size: 9.5px;
+  line-height: 1.45;
+  color: rgba(234, 245, 239, 0.72);
+  text-shadow: 0 1px 6px rgba(4, 20, 15, 0.7);
+}
+.scan-note.warn { color: #f3d49b; }
+.scan-nocam .scan-aim { opacity: 0.55; }
+.scan-nocam .scan-line { display: none; }
+
+/* ---------- demo codes ---------- */
+.scan-demos {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  margin: 12px 16px 0;
+  max-height: 170px;
+  overflow-y: auto;
+}
+.scan-demos.on { display: flex; }
+.scan-demos::-webkit-scrollbar { width: 0; }
+.scan-demo {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: 11px;
+  border: 1px solid rgba(163, 230, 197, 0.16);
+  background: rgba(255, 255, 255, 0.04);
+  text-align: left;
+}
+.scan-demo:hover { border-color: rgba(52, 211, 153, 0.4); background: rgba(52, 211, 153, 0.08); }
+.scan-demo b { font-size: 10px; font-weight: 550; color: #f1f9f5; }
+.scan-demo span { font-size: 8.5px; color: rgba(234, 245, 239, 0.48); text-align: right; }
+
+/* ---------- manual entry ---------- */
+.scan-manual { display: none; margin: 12px 16px 0; }
+.scan-manual.on { display: block; }
+.scan-manual label {
+  display: block;
+  font-size: 8.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(234, 245, 239, 0.45);
+  margin-bottom: 5px;
+}
+.scan-input { display: flex; gap: 6px; }
+.scan-input input {
+  flex: 1;
+  min-width: 0;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid rgba(163, 230, 197, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: #f3fbf7;
+  font-size: 10.5px;
+  padding: 0 11px;
+}
+.scan-input input::placeholder { color: rgba(234, 245, 239, 0.34); }
+.scan-input button {
+  flex: 0 0 auto;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 10px;
+  background: #0e9f6e;
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 600;
+}
+.scan-input button:hover { background: #12b57e; }
+
+/* ---------- foot ---------- */
+.scan-foot {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  padding: 12px 16px 0;
+}
+.scan-link { font-size: 9.5px; color: #9de8c4; }
+.scan-link:hover { text-decoration: underline; }
+
+.scan-tip {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 8px;
+  color: rgba(234, 245, 239, 0.38);
+  padding: 8px 16px 16px;
+}

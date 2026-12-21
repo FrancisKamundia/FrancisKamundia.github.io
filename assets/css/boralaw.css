@@ -1,0 +1,437 @@
+/* ============================================================
+   Bora — BoraLaw legal marketplace
+   Builds on products.css: hero profile, speciality products,
+   filterable directory, lawyer plan/value grid and sign-up forms.
+   ============================================================ */
+
+.law-hero { align-items: start; }
+.law-stats { margin-top: -8px; }
+.pstat-unit { font-size: 12px; color: var(--muted); }
+
+/* ---------- hero featured profile ---------- */
+.law-herocard {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-xl);
+  padding: 22px;
+  background:
+    radial-gradient(120% 130% at 90% 0%, rgba(16, 185, 129, 0.14), transparent 55%),
+    linear-gradient(180deg, #ffffff, #f6fbf8);
+  box-shadow: var(--shadow);
+}
+.law-herocard::after {
+  content: "";
+  position: absolute;
+  right: -46px;
+  bottom: -54px;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  border: 1px solid rgba(154, 116, 32, 0.18);
+  pointer-events: none;
+}
+.lhc-brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.lhc-brand .ic { color: var(--sand); }
+.lhc-top { display: flex; align-items: flex-start; gap: 11px; margin-top: 16px; }
+.lhc-id { flex: 1; min-width: 0; }
+.lhc-id b { display: block; font-size: 16px; letter-spacing: -0.02em; }
+.lhc-id span { display: block; font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+.lhc-rating { display: flex; align-items: baseline; gap: 5px; margin-top: 12px; font-family: var(--mono); font-size: 11.5px; color: var(--text-2); }
+.lhc-rating span:last-child { color: var(--muted); font-family: var(--font); font-size: 10.5px; }
+.stars { color: var(--amber); letter-spacing: 0.08em; font-size: 11px; }
+.lhc-specs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.lhc-specs .chip { height: 23px; font-size: 10px; background: #ffffff; }
+.lhc-prices {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  margin-top: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-s);
+  overflow: hidden;
+  background: var(--line);
+}
+.lhc-prices div { background: #f3f9f5; padding: 8px 10px; }
+.lhc-prices span { display: block; font-size: 8.5px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--dim); }
+.lhc-prices b { display: block; font-family: var(--mono); font-size: 11.5px; font-weight: 550; margin-top: 4px; color: var(--em-bright); }
+.lhc-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; font-size: 10px; color: var(--muted); }
+.lhc-foot > span { display: inline-flex; align-items: center; gap: 5px; }
+.lhc-pay { display: inline-flex; align-items: center; gap: 7px; color: var(--text-2); }
+.lhc-cta { width: 100%; margin-top: 14px; justify-content: space-between; }
+
+/* ---------- speciality products ---------- */
+.law-spec-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.spec-card {
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: #ffffff;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  transition: border-color 0.18s, background 0.18s, transform 0.18s;
+}
+.spec-card:hover {
+  border-color: rgba(16, 185, 129, 0.42);
+  background: var(--em-wash);
+  transform: translateY(-2px);
+}
+.spec-ic {
+  width: 31px;
+  height: 31px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: var(--em-wash);
+  color: var(--em-bright);
+}
+.spec-card:nth-child(4n + 2) .spec-ic { background: var(--sand-wash); color: var(--sand); }
+.spec-card:nth-child(4n + 3) .spec-ic { background: var(--sky-wash); color: var(--sky); }
+.spec-card:nth-child(4n + 4) .spec-ic { background: var(--amber-wash); color: var(--amber); }
+.spec-name { font-size: 12.5px; font-weight: 600; line-height: 1.3; }
+.spec-blurb { font-size: 10px; color: var(--muted); line-height: 1.5; min-height: 30px; }
+.spec-meta { margin-top: auto; padding-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-family: var(--mono); font-size: 9.5px; color: var(--dim); }
+.spec-meta b { color: var(--em-bright); font-weight: 550; }
+.spec-meta .ic { transition: transform 0.18s; }
+.spec-card:hover .spec-meta .ic { transform: translateX(2px); }
+
+/* ---------- toolbar ---------- */
+.law-toolbar {
+  display: grid;
+  grid-template-columns: minmax(210px, 1.7fr) repeat(3, minmax(120px, 1fr)) auto;
+  gap: 10px;
+  align-items: end;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+.law-search { position: relative; }
+.law-search > .ic {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  pointer-events: none;
+}
+.law-search .input { padding-left: 34px; }
+.law-reset { height: 42px; }
+
+/* ---------- lawyer cards ---------- */
+.law-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.lawyer-card {
+  border: 1px solid var(--line);
+  border-radius: var(--r-l);
+  padding: 16px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  transition: border-color 0.18s, background 0.18s;
+}
+.lawyer-card:hover { border-color: var(--line-3); background: linear-gradient(180deg, rgba(16, 185, 129, 0.08), #ffffff); }
+.lc-head { display: flex; align-items: flex-start; gap: 10px; }
+.lc-id { flex: 1; min-width: 0; }
+.lc-id b { display: block; font-size: 13.5px; letter-spacing: -0.015em; }
+.lc-id span { display: block; font-size: 10.5px; color: var(--muted); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lc-head .badge { flex: 0 0 auto; }
+.lc-rating { display: flex; align-items: baseline; gap: 5px; font-family: var(--mono); font-size: 11px; color: var(--text-2); }
+.lc-rating span { color: var(--muted); font-family: var(--font); font-size: 10.5px; }
+.lc-specs { display: flex; flex-wrap: wrap; gap: 5px; }
+.lc-specs .chip { height: 22px; padding: 0 8px; font-size: 9.5px; }
+.lc-prices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.lc-prices div { border: 1px solid var(--line); border-radius: 8px; padding: 7px 8px; background: #f5faf7; }
+.lc-prices span { display: block; font-size: 8px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--dim); }
+.lc-prices b { display: block; font-family: var(--mono); font-size: 10.5px; font-weight: 550; margin-top: 3px; color: var(--text-2); }
+.lc-foot { display: flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 4px; }
+.lc-pay { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); margin-right: auto; }
+.lc-pay .ic { opacity: 0.8; }
+.law-empty {
+  grid-column: 1 / -1;
+  border: 1px dashed var(--line-2);
+  border-radius: var(--r-l);
+  padding: 34px 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+.law-empty b { display: block; color: var(--text); font-size: 13.5px; margin-bottom: 4px; }
+
+/* ---------- steps ---------- */
+.law-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.law-step {
+  border: 1px solid var(--line);
+  border-radius: var(--r-l);
+  padding: 18px;
+  background: #ffffff;
+}
+.law-step-no { font-family: var(--serif); font-size: 25px; color: var(--em-bright); line-height: 1; }
+.law-step b { display: block; margin-top: 10px; font-size: 12.5px; }
+.law-step p { font-size: 11px; color: var(--muted); line-height: 1.6; margin-top: 6px; }
+
+/* ---------- lawyer plan + value ---------- */
+.law-lawyer-grid { display: grid; grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); gap: 18px; align-items: start; }
+.law-plan {
+  border: 1px solid rgba(154, 116, 32, 0.28);
+  border-radius: var(--r-xl);
+  padding: 24px;
+  background:
+    radial-gradient(110% 120% at 8% 0%, rgba(233, 218, 182, 0.42), transparent 58%),
+    linear-gradient(180deg, #ffffff, #f9f5ea);
+  box-shadow: var(--shadow);
+}
+.law-plan-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.law-plan-price { font-family: var(--serif); font-size: clamp(40px, 4vw, 52px); line-height: 1; margin-top: 18px; }
+.law-plan-price small { font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; color: var(--sand); margin-right: 6px; vertical-align: 8px; }
+.law-plan-price span { font-family: var(--mono); font-size: 11.5px; color: var(--muted); margin-left: 5px; }
+.law-plan-sub { font-size: 11.5px; color: var(--text-2); line-height: 1.6; margin-top: 10px; max-width: 340px; }
+.law-plan-list { display: grid; gap: 9px; margin-top: 18px; padding-top: 16px; border-top: 1px dashed rgba(154, 116, 32, 0.24); }
+.law-plan-list li { display: flex; gap: 8px; font-size: 11px; color: var(--muted); line-height: 1.5; }
+.law-plan-list .ic { color: var(--sand); margin-top: 1px; }
+.law-plan-debit {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 10px;
+  color: var(--muted);
+}
+.law-plan-debit .lc-pay { font-size: 10px; color: var(--text-2); }
+.law-plan .btn { margin-top: 14px; }
+.law-plan-fine { font-size: 9.5px; color: var(--muted); line-height: 1.5; margin-top: 10px; }
+
+.law-value-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.law-value {
+  border: 1px solid var(--line);
+  border-radius: var(--r-l);
+  padding: 15px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.law-value-ic {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  background: var(--em-wash);
+  color: var(--em-bright);
+}
+.law-value-ic.sand { background: var(--sand-wash); color: var(--sand); }
+.law-value b { font-size: 12px; line-height: 1.35; }
+.law-value p { font-size: 10.5px; color: var(--muted); line-height: 1.55; }
+.law-value-anchor { border-color: rgba(154, 116, 32, 0.26); background: linear-gradient(180deg, rgba(233, 218, 182, 0.4), #ffffff); }
+
+/* ---------- registration tabs + forms ---------- */
+.law-tabs { display: inline-flex; padding: 3px; gap: 2px; border: 1px solid var(--line-2); border-radius: 999px; background: #eef6f2; }
+.law-tab { height: 31px; padding: 0 15px; border-radius: 999px; font-size: 12px; color: var(--muted); transition: background 0.18s, color 0.18s; }
+.law-tab:hover { color: var(--text); }
+.law-tab.on { background: var(--em); color: #04140f; font-weight: 650; }
+
+.law-form .panel-body { padding: 20px; }
+.law-span-2 { grid-column: span 2; }
+.law-subhead, .law-form-step {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--em-bright);
+  margin: 22px 0 12px;
+}
+.law-subhead { border-top: 1px solid var(--line); padding-top: 14px; }
+.law-form-step:first-of-type { margin-top: 0; }
+.law-subhead .ic { color: var(--em-bright); }
+
+.law-spec-picker { display: flex; flex-wrap: wrap; gap: 6px; }
+.spec-opt { position: relative; cursor: pointer; }
+.spec-opt input { position: absolute; opacity: 0; pointer-events: none; }
+.spec-opt span {
+  display: inline-flex;
+  align-items: center;
+  height: 27px;
+  padding: 0 10px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  font-size: 10.5px;
+  color: var(--text-2);
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.spec-opt:hover span { border-color: var(--line-3); }
+.spec-opt input:checked + span { background: var(--em-wash); border-color: var(--em); color: var(--em-bright); font-weight: 600; }
+.spec-opt input:focus-visible + span { box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18); }
+
+.law-debit-box { border: 1px solid var(--line-2); border-radius: var(--r); padding: 14px; background: rgba(233, 218, 182, 0.32); }
+.law-debit-copy b { display: block; font-size: 11.5px; }
+.law-debit-copy span { display: block; font-size: 10px; color: var(--muted); margin-top: 2px; line-height: 1.5; }
+.law-debit-opts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.law-radio { position: relative; cursor: pointer; }
+.law-radio input { position: absolute; opacity: 0; pointer-events: none; }
+.law-radio span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-s);
+  font-size: 11px;
+  color: var(--text-2);
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.law-radio input:checked + span { background: var(--em-wash); border-color: var(--em); color: var(--em-bright); font-weight: 600; }
+.law-radio input:focus-visible + span { box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18); }
+.law-debit-total { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line-2); font-size: 11px; color: var(--muted); }
+.law-debit-total b { font-family: var(--mono); font-size: 12.5px; color: var(--sand); }
+
+.law-authorise { display: flex; align-items: flex-start; gap: 9px; margin-top: 12px; cursor: pointer; }
+.law-authorise input { width: 15px; height: 15px; margin-top: 1px; accent-color: var(--em); flex: 0 0 auto; }
+.law-authorise span { font-size: 10.5px; color: var(--muted); line-height: 1.55; }
+
+.law-form-foot { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.law-form-foot .small { max-width: 340px; }
+
+/* ---------- success panels ---------- */
+.law-success { padding: 24px; }
+.ls-top { display: flex; align-items: flex-start; gap: 12px; }
+.ls-icon { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--em-wash); color: var(--em-bright); border: 1px solid rgba(16, 185, 129, 0.3); flex: 0 0 auto; }
+.ls-top h3 { font-size: 17px; }
+.ls-top p { font-size: 11.5px; color: var(--muted); line-height: 1.6; margin-top: 4px; }
+.ls-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; margin-top: 18px; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; background: var(--line); }
+.ls-grid div { background: var(--ink-850); padding: 10px 12px; }
+.ls-grid span { display: block; font-size: 9px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--dim); }
+.ls-grid b { display: block; font-family: var(--mono); font-size: 11px; margin-top: 3px; font-weight: 550; color: var(--text-2); }
+.ls-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+
+/* ---------- profile modal ---------- */
+.prof-head { display: flex; align-items: flex-start; gap: 12px; }
+.prof-head .avatar { width: 48px; height: 48px; font-size: 14px; }
+.prof-head-id { flex: 1; min-width: 0; }
+.prof-head-id b { display: block; font-size: 15px; }
+.prof-head-id span { display: block; font-size: 11px; color: var(--muted); margin-top: 2px; }
+.prof-rating { display: flex; align-items: baseline; gap: 6px; margin-top: 7px; font-family: var(--mono); font-size: 11.5px; }
+.prof-rating span { font-family: var(--font); color: var(--muted); font-size: 10.5px; }
+.prof-bio { font-size: 11.5px; color: var(--text-2); line-height: 1.65; margin-top: 14px; }
+.prof-specs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.prof-prices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 16px; }
+.prof-prices div { border: 1px solid var(--line); border-radius: var(--r-s); padding: 9px 10px; background: #f5faf7; }
+.prof-prices span { display: block; font-size: 8.5px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--dim); }
+.prof-prices b { display: block; font-family: var(--mono); font-size: 12px; margin-top: 4px; color: var(--em-bright); }
+.prof-fee {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 9px 11px;
+  border: 1px dashed var(--line-2);
+  border-radius: var(--r-s);
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.prof-fee .ic { color: var(--sand); flex: 0 0 auto; margin-top: 1px; }
+.prof-facts { display: grid; gap: 8px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.prof-fact { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 11px; }
+.prof-fact span { color: var(--muted); display: inline-flex; align-items: center; gap: 7px; }
+.prof-fact b { font-weight: 550; color: var(--text-2); text-align: right; }
+
+/* ---------- booking ---------- */
+.book-lawyer { display: flex; align-items: center; gap: 10px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.book-lawyer .avatar { width: 38px; height: 38px; font-size: 11px; }
+.book-lawyer b { display: block; font-size: 12.5px; }
+.book-lawyer span { display: block; font-size: 10.5px; color: var(--muted); }
+.book-opts { display: grid; gap: 6px; margin-top: 14px; }
+.book-opt { position: relative; cursor: pointer; }
+.book-opt input { position: absolute; opacity: 0; pointer-events: none; }
+.book-opt > span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-s);
+  font-size: 11.5px;
+  color: var(--text-2);
+  transition: background 0.15s, border-color 0.15s;
+}
+.book-opt > span b { font-family: var(--mono); font-size: 11.5px; color: var(--em-bright); font-weight: 550; }
+.book-opt input:checked + span { background: var(--em-wash); border-color: var(--em); }
+.book-field { margin-top: 12px; }
+.book-sum { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line-2); }
+.book-sum span { font-size: 11px; color: var(--muted); }
+.book-sum b { font-family: var(--serif); font-size: 24px; font-weight: 400; color: var(--text); }
+.book-split {
+  display: grid;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 10px 12px;
+  border: 1px dashed var(--line-2);
+  border-radius: var(--r-s);
+  background: #f5faf7;
+}
+.book-split div { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 10.5px; }
+.book-split span { color: var(--muted); }
+.book-split b { font-family: var(--mono); font-size: 10.5px; font-weight: 550; color: var(--text-2); }
+.book-note { margin-top: 12px; }
+
+.book-done { text-align: center; padding: 4px 0 2px; }
+.book-done-ic { width: 46px; height: 46px; border-radius: 50%; margin: 0 auto 12px; display: grid; place-items: center; background: var(--em-wash); color: var(--em-bright); border: 1px solid rgba(16, 185, 129, 0.32); }
+.book-ref { font-family: var(--mono); font-size: 20px; letter-spacing: 0.08em; color: var(--em-bright); margin: 10px 0 4px; }
+.book-done .small { color: var(--muted); }
+.book-rows { display: grid; gap: 8px; margin-top: 16px; text-align: left; }
+.book-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 11px; }
+.book-row span { color: var(--muted); }
+.book-row b { font-weight: 550; text-align: right; }
+.book-row b.mono { font-family: var(--mono); font-size: 10.5px; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1080px) {
+  .law-spec-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .law-toolbar { grid-template-columns: minmax(180px, 1.4fr) repeat(3, minmax(110px, 1fr)); }
+  .law-reset { grid-column: 1 / -1; justify-self: start; height: 34px; }
+  .law-lawyer-grid { grid-template-columns: 1fr; }
+  .law-value-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  .law-spec-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .law-grid { grid-template-columns: minmax(0, 1fr); }
+  .law-toolbar { grid-template-columns: 1fr 1fr; }
+  .law-search { grid-column: 1 / -1; }
+  .law-steps { grid-template-columns: 1fr; }
+  .law-value-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .law-form-step { margin-top: 18px; }
+}
+@media (max-width: 620px) {
+  .law-value-grid { grid-template-columns: 1fr; }
+  .law-toolbar { grid-template-columns: 1fr; }
+  .law-reset { justify-self: stretch; }
+  .law-herocard { padding: 18px; }
+  .lhc-prices { grid-template-columns: 1fr; }
+  .lc-prices { grid-template-columns: 1fr; }
+  .law-form .form-grid { grid-template-columns: 1fr; }
+  .law-span-2 { grid-column: span 1; }
+  .law-form-foot { flex-direction: column; align-items: stretch; }
+  .law-form-foot .btn { width: 100%; }
+  .ls-grid { grid-template-columns: 1fr; }
+  .prof-prices { grid-template-columns: 1fr; }
+  .law-debit-opts { flex-direction: column; align-items: stretch; }
+  .law-debit-opts .law-radio span { justify-content: center; }
+}

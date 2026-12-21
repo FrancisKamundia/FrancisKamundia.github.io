@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bora — Every shilling finds its line</title>
+<meta name="description" content="Bora is the collection ledger for cooperatives, clubs and community funds: paylinks, mobile money and automatic reconciliation in one calm workspace.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2310b981'/%3E%3Cpath d='M8 12a9 9 0 0 1 15-2M24 20a9 9 0 0 1-15 2' fill='none' stroke='%2304140f' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='2.8' fill='%2304140f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/landing.css?v=4">
+</head>
+<body class="landing">
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="Bora home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M7.5 12.5a9 9 0 0 1 14.2-4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24.5 19.5a9 9 0 0 1-14.2 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M21.7 4.6v4h-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10.3 27.4v-4h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-word">Bora</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="about.html">About</a>
+      <a href="#products">Products</a>
+      <a href="#plans">Plans</a>
+      <a href="borapay.html">Pay</a>
+      <a href="cards.html">Cards</a>
+      <a href="apps.html">Apps</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-quiet btn-sm" href="signin.html">Sign in</a>
+      <a class="btn btn-solid btn-sm" href="console.html">Open console <span data-icon="arrow-right" data-size="14"></span></a>
+    </div>
+
+    <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span data-icon="menu" data-size="20"></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="about.html">About</a>
+  <a href="#products">Products</a>
+  <a href="#plans">Plans</a>
+  <a href="borapay.html">Pay</a>
+  <a href="cards.html">Cards</a>
+  <a href="apps.html">Apps</a>
+  <a href="signin.html">Sign in</a>
+  <a class="btn btn-solid btn-block" href="console.html">Open console</a>
+</div>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="hero-kicker">
+        <span class="live-dot"></span>
+        <span>Collections · Reconciliation · Settlement</span>
+      </div>
+      <h1 class="hero-title serif">
+        Every shilling<br>
+        finds its <em>line.</em>
+      </h1>
+      <p class="hero-lede">
+        Bora turns scattered mobile-money messages into one calm ledger.
+        Share a collection link, watch contributions arrive, and reconcile the
+        statement before the meeting even starts.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-solid btn-lg" href="console.html">Explore the console <span data-icon="arrow-right" data-size="16"></span></a>
+        <a class="btn btn-line btn-lg" href="pay.html">Open a paylink <span data-icon="external" data-size="15"></span></a>
+      </div>
+      <dl class="hero-facts">
+        <div><dt>Members on the roll</dt><dd>1,248</dd></div>
+        <div><dt>Collected this month</dt><dd>KES 2.14M</dd></div>
+        <div><dt>Matched without touch</dt><dd>92%</dd></div>
+        <div><dt>Hours returned</dt><dd>8.2</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero-stage" aria-hidden="true">
+      <div class="stage-card">
+        <div class="stage-head">
+          <span class="stage-live"><i></i> Collections · November</span>
+          <span class="stage-date">Tue 17 Nov</span>
+        </div>
+        <div class="stage-total">
+          <span class="stage-cur">KES</span>
+          <span class="stage-amount">2,146,800</span>
+        </div>
+        <div class="stage-delta"><span data-icon="trending-up" data-size="13"></span> 18.4% above October</div>
+        <div class="stage-bars" id="heroBars"></div>
+        <div class="stage-channels">
+          <span><i class="ch-em"></i> M-Pesa 75%</span>
+          <span><i class="ch-sand"></i> Bank 19%</span>
+          <span><i class="ch-sky"></i> Card 6%</span>
+        </div>
+      </div>
+
+      <div class="stage-float float-match">
+        <div class="fm-ring">
+          <svg viewBox="0 0 44 44">
+            <circle cx="22" cy="22" r="18" fill="none" stroke="rgba(163,230,197,.15)" stroke-width="3"/>
+            <circle cx="22" cy="22" r="18" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-dasharray="104 113" transform="rotate(-90 22 22)"/>
+          </svg>
+          <b>88%</b>
+        </div>
+        <div><strong>164 of 186</strong><span>statement lines matched</span></div>
+      </div>
+
+      <div class="stage-float float-pay" id="payToast">
+        <span class="avatar">ZA</span>
+        <div><strong class="t">Zawadi A.</strong><span class="s">Harvest Gala · M-Pesa</span></div>
+        <em class="a">+2,500</em>
+      </div>
+
+      <div class="stage-qr">
+        <div id="heroQr"></div>
+        <span>Scan to pay</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="rail-marquee" aria-hidden="true">
+    <div class="rail-track">
+      <span>M-PESA C2B</span><i>◆</i><span>BANK TRANSFER</span><i>◆</i><span>CARD</span><i>◆</i>
+      <span>PAYBILL</span><i>◆</i><span>OPEN BANKING</span><i>◆</i><span>M-PESA C2B</span><i>◆</i>
+      <span>BANK TRANSFER</span><i>◆</i><span>CARD</span><i>◆</i><span>PAYBILL</span><i>◆</i>
+      <span>OPEN BANKING</span><i>◆</i><span>M-PESA C2B</span><i>◆</i><span>BANK TRANSFER</span><i>◆</i>
+    </div>
+  </div>
+
+  <!-- ================= 01 COLLECT ================= -->
+  <section class="chapter" id="collect">
+    <aside class="chapter-side reveal">
+      <div class="chapter-no">01 / Collect</div>
+      <h2 class="serif">One link.<br>Every cause.</h2>
+      <p>Dues, gala seats, kitty notes and campaign gifts all live on the same
+        rails — with a payer identity attached to every shilling.</p>
+      <a class="text-link" href="pay.html">See a hosted paylink <span data-icon="arrow-right" data-size="14"></span></a>
+    </aside>
+
+    <div class="chapter-body">
+      <div class="chapter-rows">
+        <article class="chapter-row reveal">
+          <span class="cr-no">01</span>
+          <div class="cr-body">
+            <h3>One link per cause</h3>
+            <p>Open amounts, fixed tiers or per-member balances. Publish in seconds, share on WhatsApp or print the QR.</p>
+          </div>
+          <span class="cr-ic"><span data-icon="link" data-size="18"></span></span>
+        </article>
+        <article class="chapter-row reveal">
+          <span class="cr-no">02</span>
+          <div class="cr-body">
+            <h3>Identity comes built in</h3>
+            <p>Phone number, member number and receipt token are matched before the payment reaches your ledger.</p>
+          </div>
+          <span class="cr-ic"><span data-icon="fingerprint" data-size="18"></span></span>
+        </article>
+        <article class="chapter-row reveal">
+          <span class="cr-no">03</span>
+          <div class="cr-body">
+            <h3>Reminders without nagging</h3>
+            <p>Quiet nudges go only to members with a balance, and stop the moment they pay.</p>
+          </div>
+          <span class="cr-ic"><span data-icon="bell" data-size="18"></span></span>
+        </article>
+      </div>
+
+      <!-- static product window -->
+      <div class="lp-window reveal" aria-hidden="true">
+        <div class="lp-window-rail">
+          <span class="lw-dot"></span>
+          <span class="lw-ic on"><span data-icon="grid" data-size="14"></span></span>
+          <span class="lw-ic"><span data-icon="arrow-down-left" data-size="14"></span></span>
+          <span class="lw-ic"><span data-icon="link" data-size="14"></span></span>
+          <span class="lw-ic"><span data-icon="list" data-size="14"></span></span>
+          <span class="lw-ic"><span data-icon="sparkles" data-size="14"></span></span>
+        </div>
+        <div class="lp-window-main">
+          <div class="lw-top">
+            <span class="lw-org">Kijani Cooperative</span>
+            <span class="lw-search">Search the ledger…</span>
+            <span class="lw-badge">Live</span>
+          </div>
+          <div class="lw-stats">
+            <div><span>Collected</span><b>KES 2.15M</b><em>+18.4%</em></div>
+            <div><span>Settled</span><b>KES 2.08M</b><em>+11.9%</em></div>
+            <div><span>Outstanding</span><b>KES 68,400</b><em class="down">−7.2%</em></div>
+          </div>
+          <div class="lw-rows">
+            <div class="lw-row">
+              <span class="avatar avatar-sm">ZA</span>
+              <div class="lw-name"><b>Zawadi Achieng</b><span>Harvest Gala</span></div>
+              <span class="lw-ch">M-Pesa</span>
+              <b class="lw-amt">2,500</b>
+              <span class="status ok">Succeeded</span>
+            </div>
+            <div class="lw-row">
+              <span class="avatar avatar-sm sand">KM</span>
+              <div class="lw-name"><b>Koome Mutuma</b><span>Member Dues 2027</span></div>
+              <span class="lw-ch">Bank</span>
+              <b class="lw-amt">10,000</b>
+              <span class="status ok">Succeeded</span>
+            </div>
+            <div class="lw-row">
+              <span class="avatar avatar-sm">HN</span>
+              <div class="lw-name"><b>Halima Noor</b><span>Kudos Kitty</span></div>
+              <span class="lw-ch">M-Pesa</span>
+              <b class="lw-amt">500</b>
+              <span class="status ok">Succeeded</span>
+            </div>
+            <div class="lw-row muted">
+              <span class="avatar avatar-sm sand">TM</span>
+              <div class="lw-name"><b>Tende Mwangi</b><span>Harvest Gala</span></div>
+              <span class="lw-ch">Card</span>
+              <b class="lw-amt">2,500</b>
+              <span class="status pending">Pending</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 02 RECONCILE ================= -->
+  <section class="chapter chapter-flip" id="reconcile">
+    <aside class="chapter-side reveal">
+      <div class="chapter-no">02 / Reconcile</div>
+      <h2 class="serif">The engine<br>shows its work.</h2>
+      <p>Every suggestion arrives with a reason, a confidence score and the exact
+        ledger line it belongs to. Approve, split or reject — and teach the next one.</p>
+      <a class="text-link" href="sync.html">Open the sync workbench <span data-icon="arrow-right" data-size="14"></span></a>
+    </aside>
+
+    <div class="chapter-body">
+      <div class="match-stack">
+        <article class="match-card reveal">
+          <div class="match-head">
+            <span class="match-pill"><span class="live-dot"></span> Auto-matched</span>
+            <span class="match-score">99%</span>
+          </div>
+          <div class="match-amount">KES 2,500</div>
+          <div class="match-name">Zawadi Achieng · M-Pesa</div>
+          <div class="match-link">
+            <span data-icon="link" data-size="12"></span>
+            Harvest Gala — Seat #162
+          </div>
+          <ul class="match-why">
+            <li><span data-icon="check" data-size="10"></span> Exact amount match</li>
+            <li><span data-icon="check" data-size="10"></span> Phone ending 4102 on the roll</li>
+            <li><span data-icon="check" data-size="10"></span> Seat reference in metadata</li>
+          </ul>
+        </article>
+
+        <article class="match-card review reveal">
+          <div class="match-head">
+            <span class="match-pill amber"><span data-icon="eye" data-size="11"></span> Needs review</span>
+            <span class="match-score">82%</span>
+          </div>
+          <div class="match-amount">KES 12,000</div>
+          <div class="match-name">Baraka Wekesa · M-Pesa</div>
+          <div class="match-link">
+            <span data-icon="link" data-size="12"></span>
+            Solar for Schools — pledge
+          </div>
+          <p class="match-note">Amount is twice the KES 6,000 pledge on file. Likely two classroom gifts. Split across two lines?</p>
+          <div class="match-actions">
+            <span class="btn btn-solid btn-xs">Split suggests 2 × 6,000</span>
+          </div>
+        </article>
+
+        <article class="match-card rejected reveal">
+          <div class="match-head">
+            <span class="match-pill rose"><span data-icon="alert" data-size="11"></span> Unmatched</span>
+            <span class="match-score">22%</span>
+          </div>
+          <div class="match-amount">KES 25,000</div>
+          <div class="match-name">Unknown payer · Paybill 510600</div>
+          <div class="match-link">
+            <span data-icon="file" data-size="12"></span>
+            Narration “OFFERING”
+          </div>
+          <p class="match-note">No phone on the roll and no open invoice. Bora drafted a mapping rule so next week’s offering lands itself.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03 WALLET ================= -->
+  <section class="wallet-band" id="wallet">
+    <div class="wallet-band-copy reveal">
+      <div class="chapter-no">03 / Money</div>
+      <h2 class="serif">A wallet that<br>keeps the books.</h2>
+      <p>Members send, pay and save from one place. Stewards see every movement
+        already categorised, already receipted, already reconciled.</p>
+      <ul class="band-list">
+        <li><span data-icon="send" data-size="14"></span> Instant transfers to M-Pesa or bank</li>
+        <li><span data-icon="receipt" data-size="14"></span> Receipts by SMS and email, automatically</li>
+        <li><span data-icon="shield" data-size="14"></span> Audit trail on every action</li>
+      </ul>
+      <div class="band-cta">
+        <a class="btn btn-solid" href="wallet.html">Try the demo wallet</a>
+        <a class="btn btn-line" href="signin.html">Sign in to the console</a>
+      </div>
+    </div>
+
+    <div class="phone-mock reveal" aria-hidden="true">
+      <div class="pm-slab">
+        <div class="pm-status"><span>9:41</span><span>5G ▮▮▮</span></div>
+        <div class="pm-greet"><span>Good afternoon</span><b>Amina Wanjiru</b></div>
+        <div class="pm-balance">
+          <span class="pm-label">Total available</span>
+          <div class="pm-amt"><small>KES</small>96,480<span>.75</span></div>
+          <div class="pm-tags"><span class="pm-live">Bora Wallet</span><span>•••• 0612</span></div>
+        </div>
+        <div class="pm-quick">
+          <div><span class="pm-qi"><span data-icon="send" data-size="16"></span></span>Send</div>
+          <div><span class="pm-qi"><span data-icon="arrow-down-left" data-size="16"></span></span>Request</div>
+          <div><span class="pm-qi"><span data-icon="receipt" data-size="16"></span></span>Pay bill</div>
+          <div><span class="pm-qi"><span data-icon="plus" data-size="16"></span></span>Add</div>
+        </div>
+        <div class="pm-due"><span data-icon="users" data-size="14"></span><div><b>2027 dues — Q1</b><span>KES 4,000 due 30 Nov</span></div><em>Pay</em></div>
+        <div class="pm-list-head">Recent activity <span>All</span></div>
+        <div class="pm-row"><span class="pm-ic"><span data-icon="ticket" data-size="13"></span></span><div><b>Harvest Gala</b><span>Seat payment · M-Pesa</span></div><em>−2,500</em></div>
+        <div class="pm-row"><span class="pm-ic in"><span data-icon="arrow-down-left" data-size="13"></span></span><div><b>Received from Zawadi</b><span>M-Pesa · 14:32</span></div><em class="in">+12,000</em></div>
+        <div class="pm-nav"><span class="on"><span data-icon="home" data-size="17"></span></span><span><span data-icon="list" data-size="17"></span></span><span class="pm-fab"><span data-icon="plus" data-size="18"></span></span><span><span data-icon="credit-card" data-size="17"></span></span><span><span data-icon="user" data-size="17"></span></span></div>
+      </div>
+      <p class="pm-caption">Live interactive demo · Bora Wallet</p>
+    </div>
+  </section>
+
+  <!-- ================= BENTO ================= -->
+  <section class="bento-section">
+    <div class="bento-head reveal">
+      <div class="chapter-no">04 / The small print, made visible</div>
+      <h2 class="serif">Built for people<br>who answer for the money.</h2>
+    </div>
+    <div class="bento">
+      <article class="bento-card span-2 tall reveal">
+        <span class="bento-eyebrow">Audit trail</span>
+        <h3>Every action, signed and time-stamped.</h3>
+        <p>Matches, edits, approvals and exports are written to an immutable log. Hand the books to an auditor without a scramble.</p>
+        <div class="audit-strip">
+          <div class="audit-row"><span class="audit-dot"></span><div><b>Match approved</b><span>Amina Wanjiru · 14:41</span></div><span class="audit-tag">R-2078</span></div>
+          <div class="audit-row"><span class="audit-dot sand"></span><div><b>Rule created</b><span>Amina Wanjiru · 14:38</span></div><span class="audit-tag">OFFERING</span></div>
+          <div class="audit-row"><span class="audit-dot sky"></span><div><b>Export downloaded</b><span>Koome Mutuma · 13:12</span></div><span class="audit-tag">CSV</span></div>
+        </div>
+      </article>
+
+      <article class="bento-card reveal">
+        <span class="bento-eyebrow">Approvals</span>
+        <h3>Two pairs of eyes.</h3>
+        <p>Route payouts above a threshold to a second steward before anything leaves the account.</p>
+        <div class="approval-flow">
+          <span>Amina</span><i>→</i><span class="muted">Koome</span><i>→</i><span class="ok">Paid</span>
+        </div>
+      </article>
+
+      <article class="bento-card reveal">
+        <span class="bento-eyebrow">Settlement</span>
+        <h3>T+0, every day.</h3>
+        <p>Funds settle to Stanbic at 5:00 PM, or on demand. No batch windows to chase.</p>
+        <div class="settle-figure"><b>02h 14m</b><span>until the next sweep</span></div>
+      </article>
+
+      <article class="bento-card span-2 reveal">
+        <span class="bento-eyebrow">Open by design</span>
+        <h3>An API for the parts you want to keep.</h3>
+        <p>Webhooks for <span class="mono">payment.succeeded</span> and <span class="mono">sync.matched</span>, plus CSV exports that open cleanly in Excel.</p>
+        <div class="code-chip"><span class="c-key">POST</span> /v1/paylinks <span class="c-dim">→ 201 Created</span></div>
+      </article>
+
+      <article class="bento-card reveal">
+        <span class="bento-eyebrow">Roles</span>
+        <h3>Everyone sees what they should.</h3>
+        <p>Steward, approver, event lead, auditor. Permissions follow the role, not the link.</p>
+        <div class="role-stack">
+          <span class="badge badge-em">Steward</span>
+          <span class="badge badge-sand">Approver</span>
+          <span class="badge">Event lead</span>
+          <span class="badge">Auditor</span>
+        </div>
+      </article>
+
+      <article class="bento-card reveal">
+        <span class="bento-eyebrow">Reach</span>
+        <h3>Works on the phone in their pocket.</h3>
+        <p>No app install, no account required. A payer taps, pays and gets a receipt.</p>
+        <div class="reach-figure"><span data-icon="smartphone" data-size="18"></span><b>94%</b><span>of payments arrive on mobile</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= QUOTE ================= -->
+  <section class="quote-band">
+    <div class="quote-mark serif">“</div>
+    <blockquote class="serif">
+      Month-end used to take three evenings and a spreadsheet named
+      <em>final_final_v4</em>. Bora closes the books before the meeting is called to order.
+    </blockquote>
+    <div class="quote-who">
+      <span class="avatar sand">AW</span>
+      <div><b>Amina Wanjiru</b><span>Finance Steward · Kijani Cooperative, Nakuru</span></div>
+    </div>
+  </section>
+
+  <!-- ================= PRODUCTS ================= -->
+  <section class="plans products-band" id="products">
+    <div class="plans-head reveal">
+      <div class="chapter-no">05 / Products</div>
+      <h2 class="serif">Four habits,<br>one ledger.</h2>
+      <p>Points that follow shoppers, savings held with a licensed manager, church
+        giving that reconciles to the last shilling, and a marketplace where
+        advocates price their counsel.</p>
+    </div>
+    <div class="product-grid">
+      <a class="product-card reveal" href="loyalty.html">
+        <span class="product-ic"><span data-icon="gift" data-size="18"></span></span>
+        <div class="product-name">Bora Rewards</div>
+        <p>Earn at mall stores across Kenya and at Jaza Supermarkets, then redeem
+          vouchers from the same pass.</p>
+        <span class="product-foot">Malls &amp; Jaza <span data-icon="arrow-right" data-size="13"></span></span>
+      </a>
+      <a class="product-card reveal" href="savings.html">
+        <span class="product-ic"><span data-icon="coins" data-size="18"></span></span>
+        <div class="product-name">Bora Save</div>
+        <p>Money-market and fixed savings held with Tradium Asset Managers,
+          licensed and regulated by the CMA.</p>
+        <span class="product-foot">Custody &amp; yields <span data-icon="arrow-right" data-size="13"></span></span>
+      </a>
+      <a class="product-card reveal" href="church.html">
+        <span class="product-ic"><span data-icon="church" data-size="18"></span></span>
+        <div class="product-name">Bora Give</div>
+        <p>Tithes and offerings with an instant receipt and a fund ledger built
+          first for the Catholic Church of Kenya and C3.</p>
+        <span class="product-foot">Churches <span data-icon="arrow-right" data-size="13"></span></span>
+      </a>
+      <a class="product-card reveal" href="boralaw.html">
+        <span class="product-ic"><span data-icon="stamp" data-size="18"></span></span>
+        <div class="product-name">BoraLaw</div>
+        <p>A marketplace of advocates across 24 areas of law — priced by
+          consultation, representation and documents, with public ratings.</p>
+        <span class="product-foot">Legal counsel <span data-icon="arrow-right" data-size="13"></span></span>
+      </a>
+      <a class="product-card reveal" href="boralawerp.html">
+        <span class="product-ic"><span data-icon="briefcase" data-size="18"></span></span>
+        <div class="product-name">Bora Law ERP</div>
+        <p>The practice management system for law firms — matters, trust accounting,
+          eTIMS billing, M-PESA collections and AI review with human sign-off.</p>
+        <span class="product-foot">For law firms <span data-icon="arrow-right" data-size="13"></span></span>
+      </a>
+      <a class="product-card reveal" href="rotary.html">
+        <span class="product-ic"><span data-icon="users" data-size="18"></span></span>
+        <div class="product-name">Rotary APP - Powered by Bora</div>
+        <p>The member dashboard for the Rotary Club of Nairobi-Lang'ata —
+          attendance, dues, points and committees in one place.</p>
+        <span class="product-foot">Rotary clubs <span data-icon="arrow-right" data-size="13"></span></span>
+      </a>
+      <a class="product-card reveal" href="borapay.html">
+        <span class="product-ic"><span data-icon="layers" data-size="18"></span></span>
+        <div class="product-name">Bora Pay</div>
+        <p>The finance console behind the products: collect payments, reconcile the bank
+          statement, hold member balances and issue Visa &amp; Mastercard virtual cards in
+          KES, USD, EUR or GBP.</p>
+        <span class="product-foot">Payments, recon &amp; cards <span data-icon="arrow-right" data-size="13"></span></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= PLANS ================= -->
+  <section class="plans" id="plans">
+    <div class="plans-head reveal">
+      <div class="chapter-no">06 / Plans</div>
+      <h2 class="serif">Priced per collection,<br>not per headache.</h2>
+      <p>Start with one cause. Move to unlimited links when the calendar fills up.</p>
+    </div>
+    <div class="plan-grid">
+      <article class="plan reveal">
+        <div class="plan-name">Seed</div>
+        <div class="plan-price serif">Free<span>forever</span></div>
+        <p class="plan-copy">For a single collection that needs to look serious from day one.</p>
+        <ul class="plan-list">
+          <li><span data-icon="check" data-size="12"></span> One active paylink</li>
+          <li><span data-icon="check" data-size="12"></span> M-Pesa, Airtel, cards, PayPal, PesaPal &amp; crypto</li>
+          <li><span data-icon="check" data-size="12"></span> Automatic receipts</li>
+          <li><span data-icon="check" data-size="12"></span> CSV export</li>
+        </ul>
+        <a class="btn btn-line btn-block" href="signin.html">Start free</a>
+      </article>
+      <article class="plan featured reveal">
+        <div class="plan-flag">Most chosen</div>
+        <div class="plan-name">Grow</div>
+        <div class="plan-price serif">KES 3,500<span>per month</span></div>
+        <p class="plan-copy">For cooperatives running dues, events and campaigns at the same time.</p>
+        <ul class="plan-list">
+          <li><span data-icon="check" data-size="12"></span> Unlimited paylinks</li>
+          <li><span data-icon="check" data-size="12"></span> AI sync workbench</li>
+          <li><span data-icon="check" data-size="12"></span> Member ledger &amp; reminders</li>
+          <li><span data-icon="check" data-size="12"></span> Roles, approvals and audit log</li>
+          <li><span data-icon="check" data-size="12"></span> T+0 settlement</li>
+        </ul>
+        <a class="btn btn-solid btn-block" href="console.html">Open the demo console</a>
+      </article>
+      <article class="plan reveal">
+        <div class="plan-name">Steward</div>
+        <div class="plan-price serif">Custom<span>talk to us</span></div>
+        <p class="plan-copy">For federations and fund managers with more than one set of books.</p>
+        <ul class="plan-list">
+          <li><span data-icon="check" data-size="12"></span> Multiple organisations</li>
+          <li><span data-icon="check" data-size="12"></span> SSO and custom roles</li>
+          <li><span data-icon="check" data-size="12"></span> Dedicated settlement rails</li>
+          <li><span data-icon="check" data-size="12"></span> Named support steward</li>
+        </ul>
+        <a class="btn btn-line btn-block" href="#waitlist">Request a walkthrough</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta-band" id="waitlist">
+    <div class="cta-copy reveal">
+      <div class="chapter-no">Start here</div>
+      <h2 class="serif">Close the books<br>before the meeting.</h2>
+      <p>Join the early list and we will set up a demo workspace with your own
+        collections, members and statement.</p>
+      <div class="cta-points">
+        <span><span data-icon="check" data-size="11"></span> 20-minute setup</span>
+        <span><span data-icon="check" data-size="11"></span> No card required</span>
+        <span><span data-icon="check" data-size="11"></span> Your data stays yours</span>
+      </div>
+    </div>
+    <div class="cta-form-wrap reveal">
+      <form id="waitlistForm" class="cta-form" novalidate>
+        <div id="waitlistFields">
+          <div class="field">
+            <label class="label" for="wlName">Your name</label>
+            <input class="input" id="wlName" placeholder="Amina Wanjiru" autocomplete="name">
+          </div>
+          <div class="field">
+            <label class="label" for="wlEmail">Work email</label>
+            <input class="input" id="wlEmail" type="email" placeholder="you@organisation.org" autocomplete="email">
+          </div>
+          <div class="field">
+            <label class="label" for="wlOrg">Organisation</label>
+            <input class="input" id="wlOrg" placeholder="Cooperative, club or fund">
+          </div>
+          <button class="btn btn-solid btn-block btn-lg" type="submit">Request a workspace <span data-icon="arrow-right" data-size="15"></span></button>
+          <p class="cta-fine">We reply within one business day. No newsletters unless you ask.</p>
+        </div>
+        <div class="cta-success" id="waitlistSuccess">
+          <span class="cta-check"><span data-icon="check" data-size="20"></span></span>
+          <h3 class="serif">You’re on the list.</h3>
+          <p>Keep the demo open — the console, wallet and sync workbench are all live.</p>
+          <div class="cta-success-actions">
+            <a class="btn btn-solid btn-sm" href="console.html">Open console</a>
+            <a class="btn btn-line btn-sm" href="sync.html">Open sync</a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M7.5 12.5a9 9 0 0 1 14.2-4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M24.5 19.5a9 9 0 0 1-14.2 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M21.7 4.6v4h-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10.3 27.4v-4h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-word">Bora</span>
+      </a>
+      <p>The collection ledger for cooperatives, clubs and community funds. Built in Nairobi for the people who keep the books.</p>
+      <span class="foot-demo">Independent interactive concept · demo data only</span>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Product</h4>
+        <a href="console.html">Console</a>
+        <a href="sync.html">Sync workbench</a>
+        <a href="wallet.html">Bora Wallet</a>
+        <a href="loyalty.html">Bora Rewards</a>
+        <a href="savings.html">Bora Save</a>
+        <a href="church.html">Bora Give</a>
+        <a href="boralaw.html">BoraLaw</a>
+        <a href="boralawerp.html">Bora Law ERP</a>
+        <a href="rotary.html">Rotary APP</a>
+        <a href="borapay.html">Bora Pay</a>
+        <a href="apps.html">Get the app</a>
+        <a href="pay.html">Hosted paylink</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="#collect">How it works</a>
+        <a href="#plans">Plans</a>
+        <a href="#waitlist">Talk to us</a>
+        <a href="signin.html">Sign in</a>
+      </div>
+      <div>
+        <h4>Trust</h4>
+        <a href="#">Security</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Data processing</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Bora</span>
+    <span>Nairobi · Nakuru · Mombasa</span>
+    <span>No real money moves in this demo.</span>
+  </div>
+  <div class="foot-word serif" aria-hidden="true">Bora</div>
+</footer>
+
+<script src="assets/js/zs-icons.js?v=2"></script>
+<script src="assets/js/zs-core.js"></script>
+<script src="assets/js/landing.js"></script>
+</body>
+</html>
