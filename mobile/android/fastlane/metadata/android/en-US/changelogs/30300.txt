@@ -1,0 +1,5 @@
+- BoraLaw: find KSL-registered advocates by speciality, ranking and price
+- Book a consultation and pay by M-Pesa, Airtel, bank, card or crypto
+- Every BoraLaw receipt shows the 20% service fee and the advocate's share
+- Lawyers can join for KES 2,000 a month with a verified profile
+- BoraLaw is one tap from the wallet home and cached for offline reading

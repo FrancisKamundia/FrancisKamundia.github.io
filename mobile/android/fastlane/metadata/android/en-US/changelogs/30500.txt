@@ -1,0 +1,5 @@
+- Virtual debit and credit cards: issue Visa or Mastercard in KES, USD, EUR or GBP
+- Fund a debit card straight from the wallet, or pay club dues with a credit card
+- 1.5% per transaction and a 3.5% forex markup on foreign-currency spend, with the fees shown before you confirm
+- Corporate Bora Pay: fund staff wallets, issue staff cards and approve receipt-backed expense claims from one queue
+- Email receipts and alerts on every transaction from the address you signed up with

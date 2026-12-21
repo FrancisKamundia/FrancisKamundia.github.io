@@ -1,0 +1,7 @@
+app_identifier("org.kijanicoop.bora")
+apple_id("developer@kijanicoop.org")
+team_id("KJNCOOP234")
+
+for_platform :ios do
+  itc_team_id("000000000")
+end

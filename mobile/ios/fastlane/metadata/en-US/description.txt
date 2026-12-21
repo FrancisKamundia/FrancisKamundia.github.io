@@ -1,0 +1,30 @@
+Bora is the member wallet for Kijani Cooperative. Pay dues, settle a paybill, move money to your bank and keep every receipt in the same place the ledger lives.
+
+One balance covers Bora Wallet, M-Pesa and Stanbic Bank, so a payment made at the meeting and a transfer made at midnight land in the same statement.
+
+WHAT YOU CAN DO
+- Dues, gala seats and campaign pledges, each with a receipt reference (ZS-...)
+- Pay a host's paylink in three taps: amount, details, receipt
+- Issue Visa and Mastercard virtual debit or credit cards in KES, USD, EUR or GBP, and freeze one in a moment
+- Fund a debit card straight from the wallet, or pay club dues with a credit card
+- Corporate staff cards with receipt upload, narration and an approval queue
+- Email receipts and alerts on every card and wallet transaction
+- Activity grouped by day with running balances and statement export
+- Upload a bank statement into Reconcile: CSV, OFX/QFX, XLSX or a text-based PDF, parsed on the device
+- Works offline once installed - the last statement and BoraLaw stay readable
+
+VIRTUAL DEBIT & CREDIT CARDS
+Issue Visa and Mastercard cards in KES, USD, EUR or GBP. Fund a debit card from your wallet, pay club dues with a credit card, or run an entire team from the corporate Bora Pay account. Card transactions carry a 1.5% fee, plus a 3.5% forex markup on foreign-currency spend, shown before you confirm. Employees upload a receipt and a narration for credit-card expenses, and the corporate desk approves each claim and allocates the funds from the corporate wallet.
+
+BORALAW - LEGAL COUNSEL, CLEARLY PRICED
+BoraLaw is built into the app: a marketplace of KSL-registered advocates across Kenya. Compare specialities, rankings and fees before you call.
+- Filter 24 practice areas by ranking and consultation fee
+- Book a video call, an office meeting or document drafting
+- Pay by M-Pesa, Airtel Money, till, paybill, bank, card or crypto
+- BoraLaw collects the payment, keeps a 20% service fee and remits the balance to the advocate; every receipt shows the split
+- Lawyers join for KES 2,000 a month with a verified profile, bookings and monthly statements
+
+BUILT FOR THE PEOPLE WHO KEEP THE BOOKS
+Every payment returns a reference. Every reference finds its line. When the statement lands, the Bora reconciliation workbench already knows which member it came from.
+
+This is an interactive concept. Balances, paylinks, receipts and BoraLaw lawyers, fees and bookings are demo records kept on your device; no real money moves and no legal service is offered.

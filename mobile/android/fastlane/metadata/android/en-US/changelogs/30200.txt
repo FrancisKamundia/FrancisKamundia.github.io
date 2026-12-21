@@ -1,0 +1,4 @@
+- Installable app with full-screen layout
+- Offline receipts for the last synced statement
+- Next due date on the dues reminder
+- Card freeze now reaches all three rails immediately

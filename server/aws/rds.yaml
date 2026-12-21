@@ -1,0 +1,135 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  Bora ledger database: Amazon RDS for PostgreSQL in private subnets, TLS
+  enforced, encrypted at rest, credentials generated in Secrets Manager.
+  Deploy the API separately (ECS Fargate, Elastic Beanstalk or Lambda) and
+  pass it this stack's outputs.
+
+Parameters:
+  VpcId:
+    Type: AWS::EC2::VPC::Id
+    Description: VPC that also hosts the API service.
+  SubnetIds:
+    Type: List<AWS::EC2::Subnet::Id>
+    Description: Two or more private subnets in different AZs.
+  AppSecurityGroupId:
+    Type: AWS::EC2::SecurityGroup::Id
+    Description: Security group of the API tasks; the only allowed client of 5432.
+  DbName:
+    Type: String
+    Default: bora
+    AllowedPattern: "[a-z][a-z0-9]{1,62}"
+  MasterUsername:
+    Type: String
+    Default: bora
+    AllowedPattern: "[a-z][a-z0-9_]{1,30}"
+  InstanceClass:
+    Type: String
+    Default: db.t4g.micro
+    Description: Use db.t4g.small or larger for production traffic.
+  EngineVersion:
+    Type: String
+    Default: "16.4"
+  MultiAZ:
+    Type: String
+    Default: "false"
+    AllowedValues: ["true", "false"]
+  BackupRetentionDays:
+    Type: Number
+    Default: 7
+    MinValue: 1
+    MaxValue: 35
+
+Resources:
+  DbSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: Bora API to RDS PostgreSQL
+      VpcId: !Ref VpcId
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 5432
+          ToPort: 5432
+          SourceSecurityGroupId: !Ref AppSecurityGroupId
+
+  DbSubnetGroup:
+    Type: AWS::RDS::DBSubnetGroup
+    Properties:
+      DBSubnetGroupDescription: Bora private subnets
+      SubnetIds: !Ref SubnetIds
+
+  DbParameterGroup:
+    Type: AWS::RDS::DBParameterGroup
+    Properties:
+      Description: Bora - require TLS, UTC, statement timeout guards
+      Family: postgres16
+      Parameters:
+        rds.force_ssl: "1"
+        timezone: UTC
+        log_min_duration_statement: "500"
+        idle_in_transaction_session_timeout: "30000"
+
+  DbSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: bora/db
+      Description: RDS master credentials for the Bora ledger
+      GenerateSecretString:
+        SecretStringTemplate: !Sub '{"username":"${MasterUsername}"}'
+        GenerateStringKey: password
+        PasswordLength: 32
+        ExcludePunctuation: true
+
+  DbInstance:
+    Type: AWS::RDS::DBInstance
+    DeletionPolicy: Snapshot
+    UpdateReplacePolicy: Snapshot
+    Properties:
+      Engine: postgres
+      EngineVersion: !Ref EngineVersion
+      DBInstanceClass: !Ref InstanceClass
+      AllocatedStorage: "20"
+      MaxAllocatedStorage: 200
+      StorageType: gp3
+      StorageEncrypted: true
+      DBName: !Ref DbName
+      MasterUsername: !Ref MasterUsername
+      MasterUserPassword: !Sub "{{resolve:secretsmanager:${DbSecret}:SecretString:password}}"
+      DBSubnetGroupName: !Ref DbSubnetGroup
+      VPCSecurityGroups: [!Ref DbSecurityGroup]
+      PubliclyAccessible: false
+      MultiAZ: !Ref MultiAZ
+      BackupRetentionPeriod: !Ref BackupRetentionDays
+      PreferredBackupWindow: "02:00-03:00"
+      AutoMinorVersionUpgrade: true
+      CopyTagsToSnapshot: true
+      DeletionProtection: true
+      EnablePerformanceInsights: true
+      DBParameterGroupName: !Ref DbParameterGroup
+      Tags:
+        - Key: Project
+          Value: Bora
+
+Outputs:
+  Endpoint:
+    Description: RDS endpoint host
+    Value: !GetAtt DbInstance.Endpoint.Address
+    Export:
+      Name: bora-db-endpoint
+  Port:
+    Value: !GetAtt DbInstance.Endpoint.Port
+    Export:
+      Name: bora-db-port
+  DatabaseName:
+    Value: !Ref DbName
+  SecretArn:
+    Description: Secrets Manager secret holding username and password
+    Value: !Ref DbSecret
+    Export:
+      Name: bora-db-secret-arn
+  DatabaseUrlTemplate:
+    Description: >-
+      Fill PASSWORD from Secrets Manager. verify-full checks the certificate
+      against the RDS global bundle (DB_SSLROOTCERT).
+    Value: !Sub >-
+      postgresql://${MasterUsername}:PASSWORD@${DbInstance.Endpoint.Address}:${DbInstance.Endpoint.Port}/${DbName}?sslmode=verify-full

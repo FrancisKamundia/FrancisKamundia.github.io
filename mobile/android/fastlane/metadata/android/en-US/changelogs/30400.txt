@@ -1,0 +1,4 @@
+- Reconcile: upload a bank statement straight into the workbench - pick a CSV, OFX/QFX, XLSX or text-based PDF and it parses on the device
+- Each statement line is matched to a member or pledge automatically, with an honest unmatched list you can review before you post
+- The upload button now opens the system file picker inside the app
+- Add a statement without leaving Reconcile; the top bar shows the file name and line count once it lands
